@@ -1,0 +1,152 @@
+<p align="center">
+  <img src="assets/icon.png" alt="Optimizador de Cortes SINDEN" width="88" height="88" />
+</p>
+
+<h1 align="center">Optimizador de Cortes SINDEN</h1>
+
+<p align="center">
+  <strong>Aplicación gratuita de escritorio para Windows que optimiza el corte de piezas rectangulares sobre láminas (guillotina 2D).</strong><br />
+  100% sin conexión · Sin cuentas · Sin suscripciones · Español e Inglés
+</p>
+
+<p align="center">
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.4.0 para Windows (.exe / .msi)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
+</p>
+
+---
+
+![Vista principal del Optimizador de Cortes SINDEN](screenshots/01-vista-principal.png)
+
+## ¿Por qué existe este programa?
+
+Durante años me he beneficiado muchísimo de programas gratuitos en internet. **Optimizador de Cortes SINDEN** es mi forma de retribuir a la comunidad: un optimizador de corte 2D rápido, práctico y listo para taller (carpintería, melamina, MDF, vidrio, metalmecánica o acrílico), **totalmente gratuito para uso personal y comercial**, sin registros ni límites artificiales.
+
+> **Nota sobre este repositorio:** aquí se publica el **instalador oficial para Windows** y la documentación de uso. El código fuente se mantiene privado.
+
+---
+
+## ⬇️ Descarga e instalación (Windows 10 / 11 — 64 bits)
+
+Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest) y descarga el instalador que prefieras:
+
+| Archivo | Recomendado para | Tamaño aprox. |
+|---|---|---:|
+| **`Optimizador de Cortes SINDEN_1.4.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~3,8 MB |
+| **`Optimizador de Cortes SINDEN_1.4.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~5,3 MB |
+
+### Requisitos del sistema
+- **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
+- **Conexión a internet:** No requiere (funciona 100% sin conexión).
+- **Privacidad:** Sin inicio de sesión, sin telemetría y sin subir tus proyectos a la nube.
+
+> **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
+
+---
+
+## ✨ Funciones principales
+
+### 1. Motor de optimización local ultrarrápido y en paralelo
+- Calcula directamente en tu computador aprovechando múltiples núcleos del procesador (configurable en **Configuración → Rendimiento**), con barra de progreso en vivo y botón **Cancelar** en cualquier momento.
+- Evalúa varios órdenes de piezas en paralelo para que el resultado no dependa del orden en que las escribiste en la tabla.
+- Concentra los sobrantes en **retazos largos y aprovechables** en lugar de picarlos en tiras inútiles.
+- Respeta reglas reales de taller:
+  - **Ancho de corte (kerf)** del disco o sierra.
+  - **Refilado de bordes** independiente en los 4 lados (superior, inferior, izquierdo y derecho).
+  - **Dimensión mínima de retazo** (separa en el resumen los retazos aprovechables del desperdicio angosto).
+  - **Prioridad global** (*Menor desperdicio* o *Menos cortes*) y **Orientación de corte** (*Óptima*, *Horizontal primero* o *Vertical primero*).
+  - **Ajustar en una hoja** para probar si todo cabe en una sola lámina.
+
+### 2. Captura rápida, clara y a prueba de errores
+- **Interfaz de 3 columnas ajustables:** arrastra los divisores entre *Entradas*, *Diagrama* y *Resumen* a tu gusto (doble clic para restaurar); el programa recuerda tu distribución.
+- **Tablas de una sola línea por fila** para *Piezas* y *Láminas*: si achicas el panel, las columnas secundarias se ocultan ordenadamente sin perder datos y siguen editables desde cada fila.
+- **Flechas arriba/abajo** en Cantidad y Prioridad, reordenamiento por arrastre, activar/desactivar filas sin borrarlas y botón rápido para vaciar tablas.
+- **Opciones avanzadas activables por proyecto:**
+  - **Etiquetas de piezas** (ej. *Puerta*, *Lateral*, *Entrepaño*).
+  - **Materiales** (agrupa piezas y láminas por material y muestra el material junto al título de cada lámina).
+  - **Cantos** (marca cuáles de los 4 bordes llevan enchape o acabado).
+  - **Dirección de veta** (*Libre*, *A lo largo*, *A lo ancho*).
+  - **Prioridad por pieza** (opcional, del `1` al `99`, donde `1` es la prioridad más alta).
+- **Validación en vivo antes de calcular:** avisa al instante si una pieza no cabe, no coincide con el material o tiene medidas inválidas.
+- **Semáforo de colocación tras calcular:** filas en **verde** (todas colocadas), **ámbar** (colocadas parcialmente, ej. `35/40`) o **rojo** (ninguna colocada), más aviso interactivo en el Resumen que resalta la pieza faltante al hacer clic.
+- **Milímetros y centímetros (`mm` / `cm`)** con conversión sin pérdida y **sin redondear** lo que escribes en los campos editables.
+- **Deshacer y rehacer** hasta 100 pasos (`Ctrl+Z` / `Ctrl+Y`).
+
+### 3. Candados de distribuciones y secuencia de cortes guiada paso a paso
+
+![Secuencia de cortes guiada paso a paso y candados de distribuciones](screenshots/02-secuencia-guiada-y-candados.png)
+
+- **Candados por distribución:** si una o varias láminas ya quedaron exactamente como las quieres, ponles **candado** y pulsa **Recalcular (N libres)** para reoptimizar únicamente el resto de piezas y láminas. Si un candado te hace gastar láminas extra, el programa te avisa cuánto ahorrarías sin él.
+- **Apilar láminas iguales (`×N`):** las láminas con distribución idéntica se muestran una sola vez con una insignia **`×N`** en la esquina superior derecha, mientras el resumen y las etiquetas siguen contabilizando todas las unidades reales.
+- **Secuencia de cortes paso a paso:** tabla numerada (`#`, `Pieza`, `Corte`, `Resultado`) sincronizada con el diagrama. Al pulsar **Iniciar**, entras en el **modo guiado** (*Anterior* / *Siguiente*) que resalta cada corte directamente sobre la lámina para seguirlo sin errores en la sierra.
+- **Resumen detallado del material:** desglosa porcentaje y área en `mm²`/`cm²` (y equivalencia en `m²`) de piezas, retazos aprovechables, retazos angostos, pérdida por sierra y refilado, cortes totales y longitud total de corte.
+
+### 4. Visor interactivo, tema oscuro y rotación con textos siempre legibles
+
+![Modo oscuro y vista rotada con textos horizontales legibles](screenshots/03-modo-oscuro-y-rotar.png)
+
+- **Ver todas las láminas juntas** o ajustar al ancho con **Justificar**; amplía/encoge todas a la vez con `Ctrl + rueda` y desplázate con la rueda del mouse.
+- **Rotar vista (90° / 180° / 270°):** gira la lámina como prefieras verla en la mesa de corte manteniendo **todos los textos y cotas siempre horizontales y legibles**.
+- **Tema Claro, Tema Oscuro y Automático** (sigue el tema de Windows).
+- **4 paletas de colores** (*Estándar*, *Suave*, *Alto contraste* y *Monocromo*), ajuste de tamaño de texto y botones para ocultar/mostrar medidas o etiquetas.
+- **Cambio de idioma en un clic:** Español e Inglés completos.
+
+### 5. Exportar reportes listos para el taller (PDF, PNG, SVG y Excel)
+
+![Ventana de exportación con vista previa en vivo](screenshots/04-exportar-reportes.png)
+
+- **PDF vectorial personalizable:** incluye página de resumen, una página por distribución o **2, 4 o 6 láminas por hoja**, orientación automática/horizontal/vertical, posición del dibujo (arriba o centrado), tabla numerada de cortes, encabezado editable, notas para el operario y **logotipo de tu empresa** (PNG/JPG).
+- **Imagen PNG** (1600 px o alta resolución 2400 px) y **SVG vectorial** sobre fondo blanco, con vista previa instantánea antes de guardar.
+- **Libro de Excel (`.xlsx`)** con hasta 3 hojas editables: *Resumen*, *Piezas y láminas* y *Secuencia de cortes y retazos*.
+- **Guardar y cargar proyectos** en archivos `.json` abiertos y legibles.
+
+### 6. Etiquetas adhesivas con código QR y página de prueba al 100%
+
+![Imprimir etiquetas adhesivas con código QR y ajuste de impresora](screenshots/05-etiquetas-qr.png)
+
+- Genera hojas de etiquetas listas para imprimir en **PDF** o **imágenes PNG**, con **código QR** que incluye pieza, etiqueta, medidas, lámina, material, cantos y número de orden de trabajo.
+- **7 formatos comerciales Avery / estándar** (A4 y Carta) + modo **Personalizado** en milímetros.
+- **Aprovecha hojas empezadas:** haz clic directamente en el esquema de la hoja para elegir desde qué casilla empezar a imprimir.
+- **Calibración exacta de impresora:** desplazamiento horizontal/vertical en `mm` (admite negativos) y **Página de prueba a escala real (100%)** con reglas físicas de `100 mm` y `50 mm` para alinear cualquier impresora sin desperdiciar papel adhesivo.
+
+### 7. Importar desde Excel, CSV o pegando directamente
+
+![Importar piezas o láminas desde CSV, Excel o pegado directo](screenshots/06-importar-excel-csv.png)
+
+- Arrastra un archivo **`.xlsx`**, **`.csv`** o **`.tsv`**, o simplemente **copia tus filas en Excel y pégalas** dentro del programa.
+- Detecta automáticamente separadores, encabezados en español o inglés y activa las columnas adicionales detectadas (etiquetas, material, cantos, veta o prioridad).
+- Vista previa interactiva con mapeo de columnas y reporte claro fila por fila si algún dato tiene errores.
+
+### 8. Reglas completas de configuración
+
+![Ventana de configuración de reglas de optimización](screenshots/07-configuracion.png)
+
+Controla unidades, orden de dimensiones (*Largo × Ancho* o *Ancho × Largo*), decimales visibles (sin redondear tus campos de entrada), apilado de láminas iguales, prioridad, orientación de corte, retazo mínimo, refilado por lado y núcleos de procesador.
+
+---
+
+## 📊 Rendimiento: comparativa de 100 pruebas
+
+Para medir la calidad del motor de **SINDEN v1.4.0**, se ejecutó una batería de **100 casos de prueba variados** (entre 23 y 124 piezas por proyecto, láminas de `2400 × 1200 mm`, kerf `0 mm`, prioridad *menos desperdicio*) comparándolo en igualdad de parámetros frente a **CutList Optimizer PRO**:
+
+| Variable | SINDEN v1.4.0 (local) | CutList Optimizer PRO (nube) | Gana SINDEN | Empate | Gana CutList PRO | Balance global |
+|---|---:|---:|---:|---:|---:|---|
+| **Uso de lámina** (total / % prom.) | **754 láminas** (80,68%) | 770 láminas (79,37%) | 17 | 82 | 1 | **SINDEN (16 láminas menos)** |
+| **Número de cortes** (total / prom.) | 7 519 (75,2) | **7 343 (73,4)** | 41 | 11 | 48 | **CutList PRO (176 cortes menos)** |
+| **Tiempo de respuesta** (prom. / mediana) | **923 ms** (678 ms) | 9 268 ms (9 258 ms) | 100 | 0 | 0 | **SINDEN (10,0× más rápido)** |
+
+*Notas:* En los 100 casos ambos colocaron el 100% de las piezas. SINDEN se ejecutó localmente en Windows con 8 núcleos; CutList Optimizer PRO corre en servidor web e incluye latencia de red. Resultados medidos en casos sin dirección de veta ni prioridad por pieza; con prioridades distintas por pieza, SINDEN utiliza su motor propio para respetar el orden estricto.
+
+---
+
+## 📄 Licencia y créditos
+
+- **Optimizador de Cortes SINDEN** se distribuye como **software gratuito (freeware)**: puedes descargarlo, instalarlo y usarlo libremente para fines personales o comerciales sin costo. No se permite vender el instalador ni distribuirlo haciéndolo pasar por obra propia.
+- El motor de optimización utiliza [**PackingSolver**](https://github.com/fontanf/packingsolver) de **Florian Fontan**, distribuido bajo licencia **MIT** (el texto completo de la licencia se incluye dentro del instalador y en [`LICENSE_PackingSolver.txt`](LICENSE_PackingSolver.txt)).
+
+---
+
+## 💬 Comentarios y reportes de errores
+
+Si encuentras un error o quieres sugerir una mejora, abre un [**Issue**](https://github.com/alvaro-sandoval/sinden-cut-optimizer/issues) en este repositorio. El programa incluye en **Menú (⋮) → Acerca de → Exportar registro de diagnóstico** un archivo local opcional que puedes revisar y adjuntar para ayudar a diagnosticar cualquier fallo técnico.
