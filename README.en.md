@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.4.0 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.5.0 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.md"><strong>🇪🇸 Leer en Español</strong></a>
 </p>
@@ -33,8 +33,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.4.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~3.8 MB |
-| **`Optimizador de Cortes SINDEN_1.4.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~5.3 MB |
+| **`Optimizador de Cortes SINDEN_1.5.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~3.8 MB |
+| **`Optimizador de Cortes SINDEN_1.5.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~5.3 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -42,6 +42,11 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 - **Privacy:** No login, no telemetry, and your projects never leave your computer.
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
+
+### 🆕 What's new in v1.5.0
+- **Import prompt (Merge or Replace):** when the target table (*Parts* or *Sheets*) already contains rows, the app now asks whether to **Merge** the imported data with existing rows or **Replace** the entire table (always reversible with `Ctrl+Z`).
+- **Visual guide for "Cut orientation":** hovering over *Optimal*, *Horizontal first*, or *Vertical first* in Settings displays a schematic diagram showing how strips are cut and where leftovers tend to stay.
+- **Confirmation before clearing tables:** clicking the trash button on *Parts* or *Sheets* now asks for confirmation showing how many rows will be deleted, while remaining undoable with `Ctrl+Z`.
 
 ---
 
@@ -61,7 +66,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 ### 2. Clean, Fast Data Entry & Live Validation
 - **Resizable 3-column workspace:** drag the dividers between *Inputs*, *Diagram*, and *Summary* (double-click to reset); layout widths are remembered across sessions.
 - **Single-line table rows** for *Parts* and *Sheets*: narrowing the panel cleanly hides secondary columns without losing data, and hidden fields stay editable from each row.
-- **Up/down steppers** for Quantity and Priority, drag-and-drop row reordering, enable/disable checkboxes without deleting rows, and one-click clear table.
+- **Up/down steppers** for Quantity and Priority, drag-and-drop row reordering, enable/disable checkboxes without deleting rows, and clear-table button with confirmation dialog (undoable with `Ctrl+Z`).
 - **Optional per-project fields:**
   - **Part labels** (e.g. *Door*, *Side Panel*, *Shelf*).
   - **Materials** (matches parts to stock sheets by material and displays the material right next to each sheet title).
@@ -116,13 +121,13 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 - Drop an **`.xlsx`**, **`.csv`**, or **`.tsv`** file, or simply **copy rows from Excel and paste them** directly into the app.
 - Automatically detects separators, English/Spanish headers, and enables extra columns found in your data (labels, material, edge banding, grain, or priority).
-- Live preview table with column mapping and clear row-by-row error reporting.
+- Live preview table with column mapping, clear **Merge or Replace** prompt when existing rows are present (undoable with `Ctrl+Z`), and row-by-row error reporting.
 
 ### 8. Flexible Optimization Settings
 
 ![Optimization settings window](screenshots/07-configuracion.png)
 
-Configure units, dimension order (*Length × Width* or *Width × Length*), display decimals (without rounding user inputs), identical-sheet stacking, priority, cut orientation, minimum offcut size, 4-side edge trimming, and CPU core count.
+Configure units, dimension order (*Length × Width* or *Width × Length*), display decimals (without rounding user inputs), identical-sheet stacking, priority, cut orientation (with interactive schematic preview), minimum offcut size, 4-side edge trimming, and CPU core count.
 
 ---
 

@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.4.0 para Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.5.0 para Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
 </p>
@@ -33,8 +33,8 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 | Archivo | Recomendado para | Tamaño aprox. |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.4.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~3,8 MB |
-| **`Optimizador de Cortes SINDEN_1.4.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~5,3 MB |
+| **`Optimizador de Cortes SINDEN_1.5.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~3,8 MB |
+| **`Optimizador de Cortes SINDEN_1.5.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~5,3 MB |
 
 ### Requisitos del sistema
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
@@ -42,6 +42,11 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 - **Privacidad:** Sin inicio de sesión, sin telemetría y sin subir tus proyectos a la nube.
 
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
+
+### 🆕 Novedades en v1.5.0
+- **Importar (Unir o Reemplazar):** cuando la tabla destino (*Piezas* o *Láminas*) ya tiene filas con datos, el programa pregunta si deseas **Unir** lo importado con lo existente o **Reemplazar** la tabla completa (siempre reversible con `Ctrl+Z`).
+- **Ayuda visual en "Orientación de corte":** al pasar el mouse sobre *Óptima*, *Horizontal primero* o *Vertical primero* en Configuración, se muestra un dibujo esquemático que ilustra cómo se agrupan las tiras y dónde queda el sobrante.
+- **Confirmación al vaciar tablas:** el botón de eliminar todas las filas en *Piezas* y *Láminas* ahora pide confirmación indicando cuántas filas se borrarán, manteniendo la posibilidad de deshacer con `Ctrl+Z`.
 
 ---
 
@@ -61,7 +66,7 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 ### 2. Captura rápida, clara y a prueba de errores
 - **Interfaz de 3 columnas ajustables:** arrastra los divisores entre *Entradas*, *Diagrama* y *Resumen* a tu gusto (doble clic para restaurar); el programa recuerda tu distribución.
 - **Tablas de una sola línea por fila** para *Piezas* y *Láminas*: si achicas el panel, las columnas secundarias se ocultan ordenadamente sin perder datos y siguen editables desde cada fila.
-- **Flechas arriba/abajo** en Cantidad y Prioridad, reordenamiento por arrastre, activar/desactivar filas sin borrarlas y botón rápido para vaciar tablas.
+- **Flechas arriba/abajo** en Cantidad y Prioridad, reordenamiento por arrastre, activar/desactivar filas sin borrarlas y botón de vaciar tablas con ventana de confirmación (reversible con `Ctrl+Z`).
 - **Opciones avanzadas activables por proyecto:**
   - **Etiquetas de piezas** (ej. *Puerta*, *Lateral*, *Entrepaño*).
   - **Materiales** (agrupa piezas y láminas por material y muestra el material junto al título de cada lámina).
@@ -116,13 +121,13 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 - Arrastra un archivo **`.xlsx`**, **`.csv`** o **`.tsv`**, o simplemente **copia tus filas en Excel y pégalas** dentro del programa.
 - Detecta automáticamente separadores, encabezados en español o inglés y activa las columnas adicionales detectadas (etiquetas, material, cantos, veta o prioridad).
-- Vista previa interactiva con mapeo de columnas y reporte claro fila por fila si algún dato tiene errores.
+- Vista previa interactiva con mapeo de columnas, pregunta clara de **Unir** o **Reemplazar** cuando ya existen datos (reversible con `Ctrl+Z`) y reporte fila por fila si algún dato tiene errores.
 
 ### 8. Reglas completas de configuración
 
 ![Ventana de configuración de reglas de optimización](screenshots/07-configuracion.png)
 
-Controla unidades, orden de dimensiones (*Largo × Ancho* o *Ancho × Largo*), decimales visibles (sin redondear tus campos de entrada), apilado de láminas iguales, prioridad, orientación de corte, retazo mínimo, refilado por lado y núcleos de procesador.
+Controla unidades, orden de dimensiones (*Largo × Ancho* o *Ancho × Largo*), decimales visibles (sin redondear tus campos de entrada), apilado de láminas iguales, prioridad, orientación de corte (con dibujo esquemático interactivo), retazo mínimo, refilado por lado y núcleos de procesador.
 
 ---
 
