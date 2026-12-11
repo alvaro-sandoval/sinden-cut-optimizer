@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.5.1 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.6.0 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.md"><strong>🇪🇸 Leer en Español</strong></a>
 </p>
@@ -33,8 +33,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.5.1_x64-setup.exe`** | Most users (fast standard Windows installer) | ~3.8 MB |
-| **`Optimizador de Cortes SINDEN_1.5.1_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~5.3 MB |
+| **`Optimizador de Cortes SINDEN_1.6.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~3.8 MB |
+| **`Optimizador de Cortes SINDEN_1.6.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~5.3 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -43,12 +43,21 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.5.1
+### 🆕 What's new in v1.6.0
+- **Part placement (replaces "Cut orientation"):** a new option in *Settings → Optimization* to leave the offcut as **one large, reusable piece** instead of scattered across many fragments. You can choose:
+  - **Automatic:** no preference (the usual behavior).
+  - **Pack against the long side:** parts are packed against one long side of the sheet and the offcut is left as a **strip along the length**, against the other long side.
+  - **Pack against the short side:** parts are packed against one short side and the offcut is left as one **large block** against the other short side (edge to edge if possible).
+- It is defined by the **physical sides of the sheet**, not by how you see it on screen, so it does not depend on the *Rotate view* button. **It never uses more sheets than Automatic mode:** it only rearranges the sheet with the most offcut (normally the last one), and sheets with the same layout are still stacked with `×N`. Designed mainly for single-sheet jobs; it usually adds only fractions of a second.
+- **More compact offcuts on small jobs** (includes the v1.5.2 changes, which were not released separately): with 40 parts or fewer, the app also tries its own engine and uses it when it needs less sheet area or leaves the offcut more consolidated.
+- **Edge-trimming fix:** in some cases the cut reordering could move parts into the trimmed edge strip; edge trimming is now always respected.
+
+### What's new in v1.5.1 (previous)
 - **PDF export fix:** when choosing 4 or 6 sheets per page and there are fewer sheets than slots, the grid is now laid out correctly on the page instead of leaving empty gaps or misplaced sheets. Sheets on the same page are also kept aligned when one of them shows the ×N repeat badge.
 
 ### What's new in v1.5.0 (previous)
 - **Import prompt (Merge or Replace):** when the target table (*Parts* or *Sheets*) already contains rows, the app now asks whether to **Merge** the imported data with existing rows or **Replace** the entire table (always reversible with `Ctrl+Z`).
-- **Visual guide for "Cut orientation":** hovering over *Optimal*, *Horizontal first*, or *Vertical first* in Settings displays a schematic diagram showing how strips are cut and where leftovers tend to stay.
+- **Visual guide for "Cut orientation"** (in v1.6.0 this option became *Part placement*): hovering over *Optimal*, *Horizontal first*, or *Vertical first* in Settings displays a schematic diagram showing how strips are cut and where leftovers tend to stay.
 - **Confirmation before clearing tables:** clicking the trash button on *Parts* or *Sheets* now asks for confirmation showing how many rows will be deleted, while remaining undoable with `Ctrl+Z`.
 
 ---
@@ -63,7 +72,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
   - **Cut width (kerf)** for saw blade thickness.
   - **Independent edge trimming** on all 4 sides (top, bottom, left, right).
   - **Minimum offcut size** (separates reusable offcuts from narrow waste in the summary).
-  - **Optimization priority** (*Least waste* or *Fewer cuts*) and **Cut orientation** (*Optimal*, *Horizontal first*, or *Vertical first*).
+  - **Optimization priority** (*Least waste* or *Fewer cuts*) and **Part placement** (*Automatic*, *Pack against the long side*, or *Pack against the short side*).
   - **Fit on one sheet** option to test single-sheet layouts.
 
 ### 2. Clean, Fast Data Entry & Live Validation
@@ -130,7 +139,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 ![Optimization settings window](screenshots/07-configuracion.png)
 
-Configure units, dimension order (*Length × Width* or *Width × Length*), display decimals (without rounding user inputs), identical-sheet stacking, priority, cut orientation (with interactive schematic preview), minimum offcut size, 4-side edge trimming, and CPU core count.
+Configure units, dimension order (*Length × Width* or *Width × Length*), display decimals (without rounding user inputs), identical-sheet stacking, priority, part placement (with interactive schematic preview), minimum offcut size, 4-side edge trimming, and CPU core count.
 
 ---
 
