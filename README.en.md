@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.6.0 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.7.0 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.md"><strong>🇪🇸 Leer en Español</strong></a>
 </p>
@@ -33,8 +33,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.6.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~3.8 MB |
-| **`Optimizador de Cortes SINDEN_1.6.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~5.3 MB |
+| **`Optimizador de Cortes SINDEN_1.7.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.6 MB |
+| **`Optimizador de Cortes SINDEN_1.7.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.4 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -43,7 +43,12 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.6.0
+### 🆕 What's new in v1.7.0
+- **Updates from within the app:** *Menu (⋮) → About* now has a **"Check for updates"** button. If a new version exists, it downloads it, installs it and restarts the app; no more carrying installers between computers. Updates are **signed** and downloaded only from this repository.
+- **Privacy unchanged:** the app only contacts the internet when you press the button; it never checks for updates on its own. Everything else still works 100% offline.
+- **Important:** v1.7.0 is the first version with this feature, so you must install it **manually once**; from then on you can update with the button. Save your project before installing (the app closes).
+
+### What's new in v1.6.0 (previous)
 - **Part placement (replaces "Cut orientation"):** a new option in *Settings → Optimization* to leave the offcut as **one large, reusable piece** instead of scattered across many fragments. You can choose:
   - **Automatic:** no preference (the usual behavior).
   - **Pack against the long side:** parts are packed against one long side of the sheet and the offcut is left as a **strip along the length**, against the other long side.
@@ -52,7 +57,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 - **More compact offcuts on small jobs** (includes the v1.5.2 changes, which were not released separately): with 40 parts or fewer, the app also tries its own engine and uses it when it needs less sheet area or leaves the offcut more consolidated.
 - **Edge-trimming fix:** in some cases the cut reordering could move parts into the trimmed edge strip; edge trimming is now always respected.
 
-### What's new in v1.5.1 (previous)
+### What's new in v1.5.1
 - **PDF export fix:** when choosing 4 or 6 sheets per page and there are fewer sheets than slots, the grid is now laid out correctly on the page instead of leaving empty gaps or misplaced sheets. Sheets on the same page are also kept aligned when one of them shows the ×N repeat badge.
 
 ### What's new in v1.5.0 (previous)

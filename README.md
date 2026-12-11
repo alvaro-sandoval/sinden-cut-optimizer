@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.6.0 para Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.7.0 para Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
 </p>
@@ -33,8 +33,8 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 | Archivo | Recomendado para | Tamaño aprox. |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.6.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~3,8 MB |
-| **`Optimizador de Cortes SINDEN_1.6.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~5,3 MB |
+| **`Optimizador de Cortes SINDEN_1.7.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,6 MB |
+| **`Optimizador de Cortes SINDEN_1.7.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,4 MB |
 
 ### Requisitos del sistema
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
@@ -43,7 +43,12 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
 
-### 🆕 Novedades en v1.6.0
+### 🆕 Novedades en v1.7.0
+- **Actualizaciones desde el propio programa:** en *Menú (⋮) → Acerca de* hay un nuevo botón **«Buscar actualizaciones»**. Si hay una versión nueva, la descarga, la instala y reinicia el programa; ya no hace falta llevar los instaladores de un computador a otro. Las actualizaciones están **firmadas** y se descargan solo de este repositorio.
+- **Privacidad intacta:** el programa solo consulta internet cuando tú pulsas el botón; nunca busca actualizaciones por su cuenta. El resto del programa sigue funcionando 100% sin conexión.
+- **Importante:** la v1.7.0 es la primera con esta función, así que debes instalarla **manualmente una vez**; desde ahí en adelante podrás actualizar con el botón. Guarda tu proyecto antes de instalar (el programa se cierra).
+
+### Novedades en v1.6.0 (anterior)
 - **Acomodo de piezas (reemplaza a "Orientación de corte"):** nueva opción en *Configuración → Optimización* para dejar el sobrante en **un solo retazo grande y aprovechable** en lugar de repartido en muchos pedazos. Puedes elegir:
   - **Automático:** sin preferencia (el comportamiento de siempre).
   - **Arrinconar contra el lado largo:** las piezas se juntan contra un lado largo de la lámina y el sobrante queda como una **franja a lo largo**, contra el otro lado largo.
@@ -52,7 +57,7 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 - **Sobrante más junto en casos chicos** (incluye los cambios de la v1.5.2, que no se publicó por separado): con 40 piezas o menos, el programa también prueba su motor propio y lo usa si deja menos lámina usada o el sobrante más agrupado.
 - **Corrección con refilado:** en ciertos casos el reordenado de cortes podía mover piezas hacia la franja de refilado; ahora el refilado se respeta siempre.
 
-### Novedades en v1.5.1 (anterior)
+### Novedades en v1.5.1
 - **Corrección en exportar PDF:** al elegir 4 o 6 láminas por hoja y haber menos láminas que casillas, la cuadrícula ahora se acomoda correctamente en la página en lugar de dejar espacios vacíos o láminas mal distribuidas. Además, las láminas de una misma hoja quedan alineadas aunque alguna muestre la insignia de repetición ×N.
 
 ### Novedades en v1.5.0 (anterior)
