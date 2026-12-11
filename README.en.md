@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.5.0 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.5.1 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.md"><strong>🇪🇸 Leer en Español</strong></a>
 </p>
@@ -33,8 +33,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.5.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~3.8 MB |
-| **`Optimizador de Cortes SINDEN_1.5.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~5.3 MB |
+| **`Optimizador de Cortes SINDEN_1.5.1_x64-setup.exe`** | Most users (fast standard Windows installer) | ~3.8 MB |
+| **`Optimizador de Cortes SINDEN_1.5.1_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~5.3 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -43,7 +43,10 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.5.0
+### 🆕 What's new in v1.5.1
+- **PDF export fix:** when choosing 4 or 6 sheets per page and there are fewer sheets than slots, the grid is now laid out correctly on the page instead of leaving empty gaps or misplaced sheets.
+
+### What's new in v1.5.0 (previous)
 - **Import prompt (Merge or Replace):** when the target table (*Parts* or *Sheets*) already contains rows, the app now asks whether to **Merge** the imported data with existing rows or **Replace** the entire table (always reversible with `Ctrl+Z`).
 - **Visual guide for "Cut orientation":** hovering over *Optimal*, *Horizontal first*, or *Vertical first* in Settings displays a schematic diagram showing how strips are cut and where leftovers tend to stay.
 - **Confirmation before clearing tables:** clicking the trash button on *Parts* or *Sheets* now asks for confirmation showing how many rows will be deleted, while remaining undoable with `Ctrl+Z`.

@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.5.0 para Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.5.1 para Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
 </p>
@@ -33,8 +33,8 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 | Archivo | Recomendado para | Tamaño aprox. |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.5.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~3,8 MB |
-| **`Optimizador de Cortes SINDEN_1.5.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~5,3 MB |
+| **`Optimizador de Cortes SINDEN_1.5.1_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~3,8 MB |
+| **`Optimizador de Cortes SINDEN_1.5.1_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~5,3 MB |
 
 ### Requisitos del sistema
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
@@ -43,7 +43,10 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
 
-### 🆕 Novedades en v1.5.0
+### 🆕 Novedades en v1.5.1
+- **Corrección en exportar PDF:** al elegir 4 o 6 láminas por hoja y haber menos láminas que casillas, la cuadrícula ahora se acomoda correctamente en la página en lugar de dejar espacios vacíos o láminas mal distribuidas.
+
+### Novedades en v1.5.0 (anterior)
 - **Importar (Unir o Reemplazar):** cuando la tabla destino (*Piezas* o *Láminas*) ya tiene filas con datos, el programa pregunta si deseas **Unir** lo importado con lo existente o **Reemplazar** la tabla completa (siempre reversible con `Ctrl+Z`).
 - **Ayuda visual en "Orientación de corte":** al pasar el mouse sobre *Óptima*, *Horizontal primero* o *Vertical primero* en Configuración, se muestra un dibujo esquemático que ilustra cómo se agrupan las tiras y dónde queda el sobrante.
 - **Confirmación al vaciar tablas:** el botón de eliminar todas las filas en *Piezas* y *Láminas* ahora pide confirmación indicando cuántas filas se borrarán, manteniendo la posibilidad de deshacer con `Ctrl+Z`.
