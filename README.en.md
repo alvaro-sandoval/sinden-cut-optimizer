@@ -44,7 +44,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
 ### 🆕 What's new in v1.5.1
-- **PDF export fix:** when choosing 4 or 6 sheets per page and there are fewer sheets than slots, the grid is now laid out correctly on the page instead of leaving empty gaps or misplaced sheets.
+- **PDF export fix:** when choosing 4 or 6 sheets per page and there are fewer sheets than slots, the grid is now laid out correctly on the page instead of leaving empty gaps or misplaced sheets. Sheets on the same page are also kept aligned when one of them shows the ×N repeat badge.
 
 ### What's new in v1.5.0 (previous)
 - **Import prompt (Merge or Replace):** when the target table (*Parts* or *Sheets*) already contains rows, the app now asks whether to **Merge** the imported data with existing rows or **Replace** the entire table (always reversible with `Ctrl+Z`).

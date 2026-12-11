@@ -44,7 +44,7 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
 
 ### 🆕 Novedades en v1.5.1
-- **Corrección en exportar PDF:** al elegir 4 o 6 láminas por hoja y haber menos láminas que casillas, la cuadrícula ahora se acomoda correctamente en la página en lugar de dejar espacios vacíos o láminas mal distribuidas.
+- **Corrección en exportar PDF:** al elegir 4 o 6 láminas por hoja y haber menos láminas que casillas, la cuadrícula ahora se acomoda correctamente en la página en lugar de dejar espacios vacíos o láminas mal distribuidas. Además, las láminas de una misma hoja quedan alineadas aunque alguna muestre la insignia de repetición ×N.
 
 ### Novedades en v1.5.0 (anterior)
 - **Importar (Unir o Reemplazar):** cuando la tabla destino (*Piezas* o *Láminas*) ya tiene filas con datos, el programa pregunta si deseas **Unir** lo importado con lo existente o **Reemplazar** la tabla completa (siempre reversible con `Ctrl+Z`).
