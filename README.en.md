@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.8.0 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.8.1 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.md"><strong>🇪🇸 Leer en Español</strong></a>
 </p>
@@ -33,8 +33,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.8.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.6 MB |
-| **`Optimizador de Cortes SINDEN_1.8.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.4 MB |
+| **`Optimizador de Cortes SINDEN_1.8.1_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.6 MB |
+| **`Optimizador de Cortes SINDEN_1.8.1_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.4 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -43,7 +43,10 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.8.0
+### 🆕 What's new in v1.8.1
+- **Easier donations:** the *Donate with PayPal* button now opens a donation page that lets you give **with a debit or credit card**, without using a PayPal account.
+
+### What's new in v1.8.0 (previous)
 - **Support the project:** a new option at the bottom of the *Menu (⋮)* (plus a link in *About*) to make a **voluntary donation** via PayPal. The app stays free and complete; no pop-ups or reminders. Payment happens in your browser: the app handles no payment data.
 - **How to update:** from v1.7.0 use *Menu (⋮) → About → Check for updates*. Save your project before installing.
 
@@ -170,7 +173,7 @@ To evaluate the optimization engine of **SINDEN v1.4.0**, we ran a suite of **10
 
 ## ♥ Support the project
 
-SINDEN Cut Optimizer is free and will stay free. If it saves you material and time, you can support its development with a [**voluntary donation via PayPal**](https://paypal.me/alvaroisandovalt). Thank you!
+SINDEN Cut Optimizer is free and will stay free. If it saves you material and time, you can support its development with a [**voluntary donation via PayPal**](https://www.paypal.com/donate/?hosted_button_id=9SQFTA57UALT6). Thank you!
 
 ---
 

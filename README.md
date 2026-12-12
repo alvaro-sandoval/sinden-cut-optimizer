@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.8.0 para Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.8.1 para Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
 </p>
@@ -33,8 +33,8 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 | Archivo | Recomendado para | Tamaño aprox. |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.8.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,6 MB |
-| **`Optimizador de Cortes SINDEN_1.8.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,4 MB |
+| **`Optimizador de Cortes SINDEN_1.8.1_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,6 MB |
+| **`Optimizador de Cortes SINDEN_1.8.1_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,4 MB |
 
 ### Requisitos del sistema
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
@@ -43,7 +43,10 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
 
-### 🆕 Novedades en v1.8.0
+### 🆕 Novedades en v1.8.1
+- **Donar es más fácil:** el botón *Donar con PayPal* ahora abre una página de donación que permite aportar **con tarjeta débito o crédito**, sin usar una cuenta PayPal.
+
+### Novedades en v1.8.0 (anterior)
 - **Apoyar el proyecto:** nueva opción al final del *Menú (⋮)* (y un enlace en *Acerca de*) para hacer una **donación voluntaria** por PayPal. El programa sigue siendo gratuito y completo; no hay ventanas emergentes ni recordatorios. El pago se hace en tu navegador: el programa no maneja datos de pago.
 - **Cómo actualizar:** desde la v1.7.0 usa *Menú (⋮) → Acerca de → Buscar actualizaciones*. Guarda tu proyecto antes de instalar.
 
@@ -170,7 +173,7 @@ Para medir la calidad del motor de **SINDEN v1.4.0**, se ejecutó una batería d
 
 ## ♥ Apoyar el proyecto
 
-El Optimizador de Cortes SINDEN es gratuito y lo seguirá siendo. Si te ahorra material y tiempo, puedes apoyar su desarrollo con una [**donación voluntaria por PayPal**](https://paypal.me/alvaroisandovalt). ¡Gracias!
+El Optimizador de Cortes SINDEN es gratuito y lo seguirá siendo. Si te ahorra material y tiempo, puedes apoyar su desarrollo con una [**donación voluntaria por PayPal**](https://www.paypal.com/donate/?hosted_button_id=9SQFTA57UALT6). ¡Gracias!
 
 ---
 
