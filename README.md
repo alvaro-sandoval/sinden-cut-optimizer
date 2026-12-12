@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.7.0 para Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.8.0 para Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
 </p>
@@ -33,8 +33,8 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 | Archivo | Recomendado para | Tamaño aprox. |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.7.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,6 MB |
-| **`Optimizador de Cortes SINDEN_1.7.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,4 MB |
+| **`Optimizador de Cortes SINDEN_1.8.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,6 MB |
+| **`Optimizador de Cortes SINDEN_1.8.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,4 MB |
 
 ### Requisitos del sistema
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
@@ -43,7 +43,13 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
 
-### 🆕 Novedades en v1.7.0
+### 🆕 Novedades en v1.8.0
+- **Apoyar el proyecto:** nueva opción al final del *Menú (⋮)* (y un enlace en *Acerca de*) para hacer una **donación voluntaria** por PayPal. El programa sigue siendo gratuito y completo; no hay ventanas emergentes ni recordatorios. El pago se hace en tu navegador: el programa no maneja datos de pago.
+- **Cómo actualizar:** desde la v1.7.0 usa *Menú (⋮) → Acerca de → Buscar actualizaciones*. Guarda tu proyecto antes de instalar.
+
+![Ventana "Apoyar el proyecto"](screenshots/09-apoyar-el-proyecto.png)
+
+### Novedades en v1.7.0 (anterior)
 - **Actualizaciones desde el propio programa:** en *Menú (⋮) → Acerca de* hay un nuevo botón **«Buscar actualizaciones»**. Si hay una versión nueva, la descarga, la instala y reinicia el programa; ya no hace falta llevar los instaladores de un computador a otro. Las actualizaciones están **firmadas** y se descargan solo de este repositorio.
 - **Privacidad intacta:** el programa solo consulta internet cuando tú pulsas el botón; nunca busca actualizaciones por su cuenta. El resto del programa sigue funcionando 100% sin conexión.
 - **Importante:** la v1.7.0 es la primera con esta función, así que debes instalarla **manualmente una vez**; desde ahí en adelante podrás actualizar con el botón. Guarda tu proyecto antes de instalar (el programa se cierra).
@@ -159,6 +165,12 @@ Para medir la calidad del motor de **SINDEN v1.4.0**, se ejecutó una batería d
 | **Tiempo de respuesta** (prom. / mediana) | **923 ms** (678 ms) | 9 268 ms (9 258 ms) | 100 | 0 | 0 | **SINDEN (10,0× más rápido)** |
 
 *Notas:* En los 100 casos ambos colocaron el 100% de las piezas. SINDEN se ejecutó localmente en Windows con 8 núcleos; CutList Optimizer PRO corre en servidor web e incluye latencia de red. Resultados medidos en casos sin dirección de veta ni prioridad por pieza; con prioridades distintas por pieza, SINDEN utiliza su motor propio para respetar el orden estricto.
+
+---
+
+## ♥ Apoyar el proyecto
+
+El Optimizador de Cortes SINDEN es gratuito y lo seguirá siendo. Si te ahorra material y tiempo, puedes apoyar su desarrollo con una [**donación voluntaria por PayPal**](https://paypal.me/alvaroisandovalt). ¡Gracias!
 
 ---
 

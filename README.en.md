@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.7.0 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.8.0 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="README.md"><strong>🇪🇸 Leer en Español</strong></a>
 </p>
@@ -33,8 +33,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.7.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.6 MB |
-| **`Optimizador de Cortes SINDEN_1.7.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.4 MB |
+| **`Optimizador de Cortes SINDEN_1.8.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.6 MB |
+| **`Optimizador de Cortes SINDEN_1.8.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.4 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -43,7 +43,13 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.7.0
+### 🆕 What's new in v1.8.0
+- **Support the project:** a new option at the bottom of the *Menu (⋮)* (plus a link in *About*) to make a **voluntary donation** via PayPal. The app stays free and complete; no pop-ups or reminders. Payment happens in your browser: the app handles no payment data.
+- **How to update:** from v1.7.0 use *Menu (⋮) → About → Check for updates*. Save your project before installing.
+
+!["Support the project" window](screenshots/10-support-the-project.png)
+
+### What's new in v1.7.0 (previous)
 - **Updates from within the app:** *Menu (⋮) → About* now has a **"Check for updates"** button. If a new version exists, it downloads it, installs it and restarts the app; no more carrying installers between computers. Updates are **signed** and downloaded only from this repository.
 - **Privacy unchanged:** the app only contacts the internet when you press the button; it never checks for updates on its own. Everything else still works 100% offline.
 - **Important:** v1.7.0 is the first version with this feature, so you must install it **manually once**; from then on you can update with the button. Save your project before installing (the app closes).
@@ -159,6 +165,12 @@ To evaluate the optimization engine of **SINDEN v1.4.0**, we ran a suite of **10
 | **Response time** (avg. / median) | **923 ms** (678 ms) | 9,268 ms (9,258 ms) | 100 | 0 | 0 | **SINDEN (10.0× faster)** |
 
 *Notes:* Both tools placed 100% of parts across all 100 cases. SINDEN ran locally on Windows using 8 logical cores; CutList Optimizer PRO runs in the cloud and includes network latency. Measured on cases without grain direction or per-part priorities; when per-part priorities are enabled, SINDEN uses its built-in priority engine to enforce strict ordering.
+
+---
+
+## ♥ Support the project
+
+SINDEN Cut Optimizer is free and will stay free. If it saves you material and time, you can support its development with a [**voluntary donation via PayPal**](https://paypal.me/alvaroisandovalt). Thank you!
 
 ---
 
