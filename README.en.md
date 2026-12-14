@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.9.0 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.9.1 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="docs/MANUAL.md"><strong>📖 User Manual</strong></a>
   &nbsp;·&nbsp;
@@ -35,8 +35,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.9.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.7 MB |
-| **`Optimizador de Cortes SINDEN_1.9.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.5 MB |
+| **`Optimizador de Cortes SINDEN_1.9.1_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.7 MB |
+| **`Optimizador de Cortes SINDEN_1.9.1_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.5 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -45,7 +45,13 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.9.0
+### 🆕 What's new in v1.9.1
+- **Wider & maximizable User Manual:** fixed the built-in User Manual window width (now opens wide with no horizontal scrollbar) and added a **Maximize / Restore** button right next to `×` (also works by double-clicking the manual header).
+- **How to update:** *Menu (⋮) → About → Check for updates*. Save your project before installing.
+
+![Built-in User Manual in dark mode](screenshots/11-manual-usuario.png)
+
+### What's new in v1.9.0 (previous)
 - **6 full languages (English default on fresh installs):** now available in **English, Spanish, Portuguese, French, German, and Italian**, translated with natural woodworking terminology (plus automatic Excel/CSV header recognition across all 6 languages). Existing users keep their saved language preference.
 - **Inches (`in`) with fraction input:** alongside `mm` and `cm`, you can now work in decimal inches (`24.5`) or type fractions (`24 1/2`, `24-1/2`, `3/8`, `5/16"`), with areas in `in²` and square feet (`ft²`) equivalents. Your selected unit is now remembered across restarts.
 - **Built-in & GitHub User Manual (all 6 languages):** new **`?`** button in the top bar (also in Menu `⋮` and via **`F1`**) opens a minimalist 100% offline manual with instant search, light/dark themes, button icon miniatures, and visual area schematics. Also available online in [`docs/MANUAL.md`](docs/MANUAL.md) ([Español](docs/MANUAL.es.md) · [Português](docs/MANUAL.pt.md) · [Français](docs/MANUAL.fr.md) · [Deutsch](docs/MANUAL.de.md) · [Italiano](docs/MANUAL.it.md)).

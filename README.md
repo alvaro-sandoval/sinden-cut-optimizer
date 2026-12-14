@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.9.0 para Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.9.1 para Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="docs/MANUAL.es.md"><strong>📖 Manual de usuario</strong></a>
   &nbsp;·&nbsp;
@@ -35,8 +35,8 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 | Archivo | Recomendado para | Tamaño aprox. |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.9.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,7 MB |
-| **`Optimizador de Cortes SINDEN_1.9.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,5 MB |
+| **`Optimizador de Cortes SINDEN_1.9.1_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,7 MB |
+| **`Optimizador de Cortes SINDEN_1.9.1_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,5 MB |
 
 ### Requisitos del sistema
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
@@ -45,7 +45,13 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
 
-### 🆕 Novedades en v1.9.0
+### 🆕 Novedades en v1.9.1
+- **Manual integrado más cómodo:** se corrigió el ancho inicial de la ventana del Manual de usuario (ahora abre amplia, sin barra horizontal) y se agregó un botón de **Maximizar / Restaurar** junto a la `×` (también funciona con doble clic en la cabecera del manual).
+- **Cómo actualizar:** *Menú (⋮) → Acerca de → Buscar actualizaciones*. Guarda tu proyecto antes de instalar.
+
+![Manual de usuario integrado en modo oscuro](screenshots/11-manual-usuario.png)
+
+### Novedades en v1.9.0 (anterior)
 - **6 idiomas completos (inglés por defecto en instalaciones nuevas):** ahora disponible en **Inglés, Español, Portugués, Francés, Alemán e Italiano**, traducidos con vocabulario propio de carpintería y corte de tableros (y detección automática de encabezados al importar desde Excel/CSV en los 6 idiomas). Quien ya tenía español guardado conserva su preferencia.
 - **Unidades en pulgadas (`in`) con fracciones:** además de `mm` y `cm`, ahora puedes trabajar en pulgadas decimales (`24.5`) o escribiendo fracciones (`24 1/2`, `24-1/2`, `3/8`, `5/16"`), con áreas en `in²` y equivalencia en pies cuadrados (`ft²`). La unidad elegida ahora se recuerda al volver a abrir el programa.
 - **Manual de usuario completo integrado y en GitHub:** nuevo botón **`?`** en la barra superior (también en el menú `⋮` y con la tecla **`F1`**) que abre un manual minimalista 100 % sin conexión con buscador, modo claro/oscuro, figuras en miniatura de botones y esquemas visuales de todas las funciones. También disponible aquí en [`docs/MANUAL.es.md`](docs/MANUAL.es.md) ([English](docs/MANUAL.md) · [Português](docs/MANUAL.pt.md) · [Français](docs/MANUAL.fr.md) · [Deutsch](docs/MANUAL.de.md) · [Italiano](docs/MANUAL.it.md)).
