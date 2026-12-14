@@ -6,11 +6,13 @@
 
 <p align="center">
   <strong>Free Windows desktop application for 2D guillotine rectangular cut optimization.</strong><br />
-  100% Offline · No Account Required · No Subscriptions · English &amp; Spanish
+  100% Offline · No Account Required · No Subscriptions · 6 Languages (EN, ES, PT, FR, DE, IT)
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.8.1 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.9.0 for Windows (.exe / .msi)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="docs/MANUAL.md"><strong>📖 User Manual</strong></a>
   &nbsp;·&nbsp;
   <a href="README.md"><strong>🇪🇸 Leer en Español</strong></a>
 </p>
@@ -33,8 +35,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.8.1_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.6 MB |
-| **`Optimizador de Cortes SINDEN_1.8.1_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.4 MB |
+| **`Optimizador de Cortes SINDEN_1.9.0_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.7 MB |
+| **`Optimizador de Cortes SINDEN_1.9.0_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.5 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -43,7 +45,14 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.8.1
+### 🆕 What's new in v1.9.0
+- **6 full languages (English default on fresh installs):** now available in **English, Spanish, Portuguese, French, German, and Italian**, translated with natural woodworking terminology (plus automatic Excel/CSV header recognition across all 6 languages). Existing users keep their saved language preference.
+- **Inches (`in`) with fraction input:** alongside `mm` and `cm`, you can now work in decimal inches (`24.5`) or type fractions (`24 1/2`, `24-1/2`, `3/8`, `5/16"`), with areas in `in²` and square feet (`ft²`) equivalents. Your selected unit is now remembered across restarts.
+- **Built-in & GitHub User Manual (all 6 languages):** new **`?`** button in the top bar (also in Menu `⋮` and via **`F1`**) opens a minimalist 100% offline manual with instant search, light/dark themes, button icon miniatures, and visual area schematics. Also available online in [`docs/MANUAL.md`](docs/MANUAL.md) ([Español](docs/MANUAL.es.md) · [Português](docs/MANUAL.pt.md) · [Français](docs/MANUAL.fr.md) · [Deutsch](docs/MANUAL.de.md) · [Italiano](docs/MANUAL.it.md)).
+- **Polite reminder every 100 launches:** every 100 uses, a short window invites you to support the project with a voluntary PayPal donation (never blocks your work or opens your browser automatically).
+- **How to update:** from v1.7.0 use *Menu (⋮) → About → Check for updates*. Save your project before installing.
+
+### What's new in v1.8.1 (previous)
 - **Easier donations:** the *Donate with PayPal* button now opens a donation page that lets you give **with a debit or credit card**, without using a PayPal account.
 
 ### What's new in v1.8.0 (previous)
@@ -101,7 +110,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
   - **Per-part priority** (optional, `1` to `99`, where `1` is highest priority).
 - **Live pre-calculation validation:** instant warning icons if a part won't fit, lacks a matching material sheet, or has invalid dimensions.
 - **Post-calculation status indicators:** color-coded + accessible rows in **green** (all placed), **amber** (partially placed, e.g. `35/40`), or **red** (none placed), plus an interactive Summary alert that jumps directly to any unplaced part.
-- **Millimeters & centimeters (`mm` / `cm`)** with lossless conversion and **no forced rounding** on editable input fields.
+- **Millimeters, centimeters & inches (`mm` / `cm` / `in`)** with lossless conversion, fraction input in inches (`24 1/2`, `3/8`), remembered unit preference, and **no forced rounding** on editable input fields.
 - **Undo & Redo** up to 100 steps (`Ctrl+Z` / `Ctrl+Y`).
 
 ### 3. Layout Locks & Step-by-Step Guided Cut Sequence
@@ -111,7 +120,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 - **Lock favorite layouts:** click the **lock** icon on any sheet layout you want to keep, then click **Recalculate (N unlocked)** to re-optimize only the remaining parts and sheets. If locking a sheet costs extra sheets or material, the app notifies you how much you could save without locks.
 - **Stack identical sheets (`×N`):** identical layouts are shown once with a **`×N`** badge in the top-right corner, while summary totals and printed labels still count every physical sheet and part.
 - **Guided cut sequence:** numbered table (`#`, `Part`, `Cut`, `Result`) synced directly with the diagram. Click **Start** to step through cuts one by one (*Previous* / *Next*) with the active cut highlighted directly on the sheet.
-- **Detailed area breakdown:** shows part area, reusable offcuts, narrow waste, blade kerf & trim loss (in `mm²`/`cm²` and `m²`), total cuts, and total cut length.
+- **Detailed area breakdown:** shows part area, reusable offcuts, narrow waste, blade kerf & trim loss (in `mm²`/`cm²`/`in²` and `m²` or `ft²`), total cuts, and total cut length.
 
 ### 4. Interactive Viewer, Dark Mode & Readable Rotated View
 
@@ -121,7 +130,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 - **Rotate view (90° / 180° / 270°):** rotate sheets to match your panel saw while keeping **all labels and dimensions horizontal and easy to read**.
 - **Light, Dark, and System themes** (follows Windows appearance).
 - **4 color palettes** (*Standard*, *Soft*, *High Contrast*, *Monochrome*), adjustable label font size, and toggles for dimensions/labels.
-- **Instant bilingual UI:** switch between English and Spanish in one click.
+- **Instant multi-language UI:** switch between 6 full languages (English, Spanish, Portuguese, French, German, and Italian) in one click, plus a built-in searchable **User Manual** (`?` or `F1`).
 
 ### 5. Workshop-Ready Exports (PDF, PNG, SVG & Excel)
 
@@ -146,7 +155,7 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 ![Import parts or sheets from CSV, Excel, or direct paste](screenshots/06-importar-excel-csv.png)
 
 - Drop an **`.xlsx`**, **`.csv`**, or **`.tsv`** file, or simply **copy rows from Excel and paste them** directly into the app.
-- Automatically detects separators, English/Spanish headers, and enables extra columns found in your data (labels, material, edge banding, grain, or priority).
+- Automatically detects separators, column headers in all 6 languages, and enables extra columns found in your data (labels, material, edge banding, grain, or priority).
 - Live preview table with column mapping, clear **Merge or Replace** prompt when existing rows are present (undoable with `Ctrl+Z`), and row-by-row error reporting.
 
 ### 8. Flexible Optimization Settings

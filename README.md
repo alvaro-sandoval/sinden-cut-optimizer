@@ -6,11 +6,13 @@
 
 <p align="center">
   <strong>Aplicación gratuita de escritorio para Windows que optimiza el corte de piezas rectangulares sobre láminas (guillotina 2D).</strong><br />
-  100% sin conexión · Sin cuentas · Sin suscripciones · Español e Inglés
+  100% sin conexión · Sin cuentas · Sin suscripciones · 6 idiomas (EN, ES, PT, FR, DE, IT)
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.8.1 para Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Descargar v1.9.0 para Windows (.exe / .msi)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="docs/MANUAL.es.md"><strong>📖 Manual de usuario</strong></a>
   &nbsp;·&nbsp;
   <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
 </p>
@@ -33,8 +35,8 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 | Archivo | Recomendado para | Tamaño aprox. |
 |---|---|---:|
-| **`Optimizador de Cortes SINDEN_1.8.1_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,6 MB |
-| **`Optimizador de Cortes SINDEN_1.8.1_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,4 MB |
+| **`Optimizador de Cortes SINDEN_1.9.0_x64-setup.exe`** | La mayoría de usuarios (instalador clásico rápido) | ~4,7 MB |
+| **`Optimizador de Cortes SINDEN_1.9.0_x64_en-US.msi`** | Instalaciones en empresa o entornos Windows MSI | ~6,5 MB |
 
 ### Requisitos del sistema
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
@@ -43,7 +45,14 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 
 > **Aviso de Windows SmartScreen:** como es un programa gratuito independiente sin certificado comercial de pago, la primera vez que abras el instalador Windows puede mostrar la pantalla azul *"Windows protegió su PC"*. Haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"** para completar la instalación. También publicamos los códigos de verificación **SHA-256** en cada lanzamiento.
 
-### 🆕 Novedades en v1.8.1
+### 🆕 Novedades en v1.9.0
+- **6 idiomas completos (inglés por defecto en instalaciones nuevas):** ahora disponible en **Inglés, Español, Portugués, Francés, Alemán e Italiano**, traducidos con vocabulario propio de carpintería y corte de tableros (y detección automática de encabezados al importar desde Excel/CSV en los 6 idiomas). Quien ya tenía español guardado conserva su preferencia.
+- **Unidades en pulgadas (`in`) con fracciones:** además de `mm` y `cm`, ahora puedes trabajar en pulgadas decimales (`24.5`) o escribiendo fracciones (`24 1/2`, `24-1/2`, `3/8`, `5/16"`), con áreas en `in²` y equivalencia en pies cuadrados (`ft²`). La unidad elegida ahora se recuerda al volver a abrir el programa.
+- **Manual de usuario completo integrado y en GitHub:** nuevo botón **`?`** en la barra superior (también en el menú `⋮` y con la tecla **`F1`**) que abre un manual minimalista 100 % sin conexión con buscador, modo claro/oscuro, figuras en miniatura de botones y esquemas visuales de todas las funciones. También disponible aquí en [`docs/MANUAL.es.md`](docs/MANUAL.es.md) ([English](docs/MANUAL.md) · [Português](docs/MANUAL.pt.md) · [Français](docs/MANUAL.fr.md) · [Deutsch](docs/MANUAL.de.md) · [Italiano](docs/MANUAL.it.md)).
+- **Recordatorio cordial cada 100 aperturas:** cada 100 usos del programa aparece una breve ventana invitando a apoyar el proyecto con una donación voluntaria por PayPal (sin bloquear el trabajo ni abrir el navegador por sí sola).
+- **Cómo actualizar:** desde la v1.7.0 usa *Menú (⋮) → Acerca de → Buscar actualizaciones*. Guarda tu proyecto antes de instalar.
+
+### Novedades en v1.8.1 (anterior)
 - **Donar es más fácil:** el botón *Donar con PayPal* ahora abre una página de donación que permite aportar **con tarjeta débito o crédito**, sin usar una cuenta PayPal.
 
 ### Novedades en v1.8.0 (anterior)
@@ -101,7 +110,7 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
   - **Prioridad por pieza** (opcional, del `1` al `99`, donde `1` es la prioridad más alta).
 - **Validación en vivo antes de calcular:** avisa al instante si una pieza no cabe, no coincide con el material o tiene medidas inválidas.
 - **Semáforo de colocación tras calcular:** filas en **verde** (todas colocadas), **ámbar** (colocadas parcialmente, ej. `35/40`) o **rojo** (ninguna colocada), más aviso interactivo en el Resumen que resalta la pieza faltante al hacer clic.
-- **Milímetros y centímetros (`mm` / `cm`)** con conversión sin pérdida y **sin redondear** lo que escribes en los campos editables.
+- **Milímetros, centímetros y pulgadas (`mm` / `cm` / `in`)** con conversión sin pérdida, soporte de fracciones en pulgadas (`24 1/2`, `3/8`), recuerdo automático de la unidad elegida y **sin redondear** lo que escribes en los campos editables.
 - **Deshacer y rehacer** hasta 100 pasos (`Ctrl+Z` / `Ctrl+Y`).
 
 ### 3. Candados de distribuciones y secuencia de cortes guiada paso a paso
@@ -111,7 +120,7 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 - **Candados por distribución:** si una o varias láminas ya quedaron exactamente como las quieres, ponles **candado** y pulsa **Recalcular (N libres)** para reoptimizar únicamente el resto de piezas y láminas. Si un candado te hace gastar láminas extra, el programa te avisa cuánto ahorrarías sin él.
 - **Apilar láminas iguales (`×N`):** las láminas con distribución idéntica se muestran una sola vez con una insignia **`×N`** en la esquina superior derecha, mientras el resumen y las etiquetas siguen contabilizando todas las unidades reales.
 - **Secuencia de cortes paso a paso:** tabla numerada (`#`, `Pieza`, `Corte`, `Resultado`) sincronizada con el diagrama. Al pulsar **Iniciar**, entras en el **modo guiado** (*Anterior* / *Siguiente*) que resalta cada corte directamente sobre la lámina para seguirlo sin errores en la sierra.
-- **Resumen detallado del material:** desglosa porcentaje y área en `mm²`/`cm²` (y equivalencia en `m²`) de piezas, retazos aprovechables, retazos angostos, pérdida por sierra y refilado, cortes totales y longitud total de corte.
+- **Resumen detallado del material:** desglosa porcentaje y área en `mm²`/`cm²`/`in²` (y equivalencia en `m²` o `ft²`) de piezas, retazos aprovechables, retazos angostos, pérdida por sierra y refilado, cortes totales y longitud total de corte.
 
 ### 4. Visor interactivo, tema oscuro y rotación con textos siempre legibles
 
@@ -121,7 +130,7 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 - **Rotar vista (90° / 180° / 270°):** gira la lámina como prefieras verla en la mesa de corte manteniendo **todos los textos y cotas siempre horizontales y legibles**.
 - **Tema Claro, Tema Oscuro y Automático** (sigue el tema de Windows).
 - **4 paletas de colores** (*Estándar*, *Suave*, *Alto contraste* y *Monocromo*), ajuste de tamaño de texto y botones para ocultar/mostrar medidas o etiquetas.
-- **Cambio de idioma en un clic:** Español e Inglés completos.
+- **Cambio de idioma en un clic:** 6 idiomas completos (Inglés, Español, Portugués, Francés, Alemán e Italiano) y **manual integrado** con buscador (`?` o `F1`).
 
 ### 5. Exportar reportes listos para el taller (PDF, PNG, SVG y Excel)
 
@@ -146,7 +155,7 @@ Ve a la sección [**Releases (última versión)**](https://github.com/alvaro-san
 ![Importar piezas o láminas desde CSV, Excel o pegado directo](screenshots/06-importar-excel-csv.png)
 
 - Arrastra un archivo **`.xlsx`**, **`.csv`** o **`.tsv`**, o simplemente **copia tus filas en Excel y pégalas** dentro del programa.
-- Detecta automáticamente separadores, encabezados en español o inglés y activa las columnas adicionales detectadas (etiquetas, material, cantos, veta o prioridad).
+- Detecta automáticamente separadores, encabezados en los 6 idiomas y activa las columnas adicionales detectadas (etiquetas, material, cantos, veta o prioridad).
 - Vista previa interactiva con mapeo de columnas, pregunta clara de **Unir** o **Reemplazar** cuando ya existen datos (reversible con `Ctrl+Z`) y reporte fila por fila si algún dato tiene errores.
 
 ### 8. Reglas completas de configuración
