@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.9.2 for Windows (.exe / .msi)</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-cut-optimizer/releases/latest"><strong>⬇️ Download v1.9.3 for Windows (.exe / .msi)</strong></a>
   &nbsp;·&nbsp;
   <a href="docs/MANUAL.md"><strong>📖 User Manual</strong></a>
   &nbsp;·&nbsp;
@@ -35,8 +35,8 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 | File | Best for | Approx. size |
 |---|---|---:|
-| **`SINDEN Cut Optimizer_1.9.2_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.7 MB |
-| **`SINDEN Cut Optimizer_1.9.2_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.5 MB |
+| **`SINDEN Cut Optimizer_1.9.3_x64-setup.exe`** | Most users (fast standard Windows installer) | ~4.7 MB |
+| **`SINDEN Cut Optimizer_1.9.3_x64_en-US.msi`** | Enterprise / MSI Windows deployments | ~6.5 MB |
 
 ### System Requirements
 - **OS:** Windows 10 or Windows 11 (64-bit).
@@ -45,7 +45,11 @@ Go to [**Releases (latest version)**](https://github.com/alvaro-sandoval/sinden-
 
 > **Windows SmartScreen notice:** because this is an independent free application without a paid commercial code-signing certificate, Windows may display *"Windows protected your PC"* the first time you run the installer. Click **"More info"** → **"Run anyway"** to install. **SHA-256 checksums** are published with every release so you can verify file integrity.
 
-### 🆕 What's new in v1.9.2
+### 🆕 What's new in v1.9.3
+- **Start Menu shortcut fix on in-app updates:** when updating from inside the app (*Check for updates*), the installer now ensures the **SINDEN Cut Optimizer** Start Menu shortcut is always created.
+- **How to update:** *Menu (⋮) → About → Check for updates*. Save your project before installing.
+
+### What's new in v1.9.2 (previous)
 - **English default installed name:** the app now installs on Windows as **SINDEN Cut Optimizer** (in the Start Menu and in both `.exe` and `.msi` installers). When upgrading from an older version installed under the Spanish name, the previous entry is replaced automatically without losing your settings or projects.
 - **How to update:** *Menu (⋮) → About → Check for updates*. Save your project before installing.
 
