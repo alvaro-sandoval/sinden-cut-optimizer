@@ -202,6 +202,7 @@ SINDEN Cut Optimizer is free and will stay free. If it saves you material and ti
 
 - **SINDEN Cut Optimizer** is released as **freeware**: you may download, install, and use it free of charge for both personal and commercial projects. Selling the installer or redistributing it as your own work is not permitted.
 - The optimization engine incorporates [**PackingSolver**](https://github.com/fontanf/packingsolver) by **Florian Fontan**, licensed under the **MIT License** (the full license text is bundled inside the installer and available in [`LICENSE_PackingSolver.txt`](LICENSE_PackingSolver.txt)).
+- Developed by SINDEN with the help of the AI assistants Claude (Anthropic) and Gemini (Google).
 
 ---
 
