@@ -245,7 +245,7 @@ _Référence détaillée des onglets Général, Optimisation et Performances._
 | Général | Apparence (Thème) | Clair, Sombre ou Suivre le thème de Windows. |
 | Optimisation | Grouper les panneaux au plan identique | Auto (regroupe les plans identiques avec ×N), Oui ou Non (affiche chaque panneau individuellement). |
 | Optimisation | Priorité d'optimisation | Moins de pertes (privilégie moins de panneaux et de grandes chutes regroupées) ou Moins de coupes (privilégie des schémas plus simples avec moins de passes de scie). |
-| Optimisation | Placement des pièces | Automatique (meilleure imbrication globale), Tasser contre le grand côté (laisse une bande de chute sur toute la longueur opposée) ou Tasser contre le petit côté (laisse un grand bloc rectangulaire de chute sur le petit côté opposé). |
+| Optimisation | Placement des pièces | Automatique (laisse la plus grande chute possible, quel que soit le côté), Tasser contre le grand côté (laisse une bande de chute sur toute la longueur opposée) ou Tasser contre le petit côté (laisse un grand bloc rectangulaire de chute sur le petit côté opposé). |
 | Optimisation | Dimension minimale de chute | Plus petit côté qu'une chute doit mesurer pour être comptée comme chute réutilisable plutôt que comme perte étroite. |
 | Optimisation | Rognage des bords (Haut / Bas / Gauche / Droite) | Marge délignée sur chaque bord des panneaux bruts avant le débit des pièces (utile pour les chants d'usine abîmés). Déduite automatiquement de la zone utile. |
 | Performances | Cœurs CPU | Nombre de fils parallèles utilisés pendant le calcul (par défaut la moitié des cœurs disponibles). Davantage de cœurs testent plusieurs ordres simultanément sur les gros débits. |
@@ -253,7 +253,7 @@ _Référence détaillée des onglets Général, Optimisation et Performances._
 > **Modes de placement des pièces (côtés physiques du panneau)** — Grand côté et Petit côté désignent toujours les bords physiques du panneau, même si vous pivotez l'affichage à l'écran.
 
 > [!TIP]
-> **Le placement des pièces ne consomme jamais de panneau supplémentaire:** Lorsque vous choisissez Tasser contre le grand côté ou Tasser contre le petit côté, SINDEN calcule d'abord le nombre optimal de panneaux en mode Automatique, puis réorganise uniquement le panneau comportant le plus de chute (ainsi que ses copies identiques ×N), garantissant de ne jamais utiliser plus de panneaux qu'en Automatique.
+> **Le placement des pièces ne consomme jamais de panneau supplémentaire:** Dans les trois modes (Automatique, grand côté et petit côté), le programme calcule d'abord le nombre de panneaux puis réorganise uniquement le panneau comportant le plus de chute (et ses copies identiques ×N) : changer de mode ne change pas le nombre de panneaux. Le mode Automatique garde la plus grande chute ; avec la priorité « moins de coupes », les coupes passent d'abord.
 
 Utilisez Rétablir les valeurs par défaut en bas à gauche de Paramètres pour revenir aux réglages d'origine.
 

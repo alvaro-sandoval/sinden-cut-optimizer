@@ -245,7 +245,7 @@ _Detailed reference for General, Optimization, and Performance tabs._
 | General | Appearance (Theme) | Light, Dark, or Follow Windows theme. |
 | Optimization | Stack identical sheets | Auto (groups identical layouts under ×N), Yes, or No (shows every sheet individually). |
 | Optimization | Optimization priority | Less waste (prefers fewer sheets and larger consolidated leftovers) or Fewer cuts (prefers simpler cut trees with fewer saw passes). |
-| Optimization | Piece packing | Automatic (best overall nesting), Pack against long side (leaves a long strip leftover along the opposite long edge), or Pack against short side (leaves a large rectangular block leftover against the opposite short edge). |
+| Optimization | Piece packing | Automatic (leaves the largest possible offcut, on whichever side), Pack against long side (leaves a long strip leftover along the opposite long edge), or Pack against short side (leaves a large rectangular block leftover against the opposite short edge). |
 | Optimization | Minimum leftover dimension | Shortest side a leftover must have to count as a usable offcut rather than narrow waste. |
 | Optimization | Sheet trim (Top / Bottom / Left / Right) | Margin trimmed off each edge of raw sheets before cutting parts (useful for rough factory edges). Subtracts from the usable area automatically. |
 | Performance | CPU cores | Number of parallel threads used during optimization (defaults to half of available cores). More cores test multiple part orderings simultaneously on larger jobs. |
@@ -253,7 +253,7 @@ _Detailed reference for General, Optimization, and Performance tabs._
 > **Piece packing modes (physical sheet sides)** — Long side and Short side always refer to the physical edges of the sheet, regardless of whether you rotate the diagram view.
 
 > [!TIP]
-> **Piece packing never wastes extra sheets:** When you choose Pack against long side or Pack against short side, SINDEN first computes the optimal sheet count in Automatic mode and then re-packs only the sheet with the most leftover (plus any identical ×N copies), guaranteeing you never use more sheets than Automatic.
+> **Piece packing never wastes extra sheets:** In all three modes (Automatic, long side and short side) the program first works out the sheet count and then re-packs only the sheet with the most leftover (plus any identical ×N copies), so switching modes does not change the number of sheets. Automatic keeps the largest single offcut; with the Fewer cuts priority, cuts come first.
 
 Use Reset defaults at the bottom left of Settings to restore all settings to factory values.
 

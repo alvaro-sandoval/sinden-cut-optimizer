@@ -245,7 +245,7 @@ _Guida dettagliata alle schede Generali, Ottimizzazione e Prestazioni._
 | Generali | Aspetto (Tema) | Chiaro, Scuro o Segui il tema di Windows. |
 | Ottimizzazione | Impila pannelli con lo stesso schema | Automatico (raggruppa schemi identici sotto ×N), Sì oppure No (mostra ogni singolo pannello separatamente). |
 | Ottimizzazione | Priorità di ottimizzazione | Minor scarto (privilegia meno pannelli e ritagli grandi riutilizzabili) o Meno tagli (privilegia alberi di taglio più semplici con meno passate di lama). |
-| Ottimizzazione | Disposizione pezzi | Automatica (miglior incastro complessivo), Accosta al lato lungo (lascia una fascia lunga di ritaglio lungo il lato lungo opposto) o Accosta al lato corto (lascia un grande blocco rettangolare contro il lato corto opposto). |
+| Ottimizzazione | Disposizione pezzi | Automatica (lascia il ritaglio più grande possibile, su qualsiasi lato), Accosta al lato lungo (lascia una fascia lunga di ritaglio lungo il lato lungo opposto) o Accosta al lato corto (lascia un grande blocco rettangolare contro il lato corto opposto). |
 | Ottimizzazione | Dimensione minima ritaglio | Lato più corto che un avanzo deve avere per essere conteggiato come ritaglio riutilizzabile anziché scarto stretto. |
 | Ottimizzazione | Rifilatura bordi (Sup. / Inf. / Sin. / Des.) | Margine rifilato da ogni bordo dei pannelli grezzi prima di tagliare i pezzi (utile per bordi di fabbrica rovinati). Viene sottratto automaticamente dall'area utile. |
 | Prestazioni | Core per il calcolo | Numero di thread paralleli usati durante l'ottimizzazione (predefinito: metà dei core disponibili). Più core provano in parallelo diversi ordini di taglio sui lavori complessi. |
@@ -253,7 +253,7 @@ _Guida dettagliata alle schede Generali, Ottimizzazione e Prestazioni._
 > **Modalità Disposizione pezzi (lati fisici del pannello)** — Lato lungo e Lato corto si riferiscono sempre ai bordi fisici del pannello, indipendentemente dalla rotazione della vista.
 
 > [!TIP]
-> **La Disposizione pezzi non spreca mai pannelli extra:** Quando scegli Accosta al lato lungo o Accosta al lato corto, SINDEN calcola prima il numero minimo di pannelli in modalità Automatica e poi riorganizza solo il pannello con più avanzo (e le eventuali copie ×N), garantendo di non usare mai più pannelli della modalità Automatica.
+> **La Disposizione pezzi non spreca mai pannelli extra:** In tutte e tre le modalità (Automatica, lato lungo e lato corto) il programma calcola prima il numero di pannelli e poi riorganizza solo il pannello con più avanzo (e le eventuali copie ×N): cambiare modalità non cambia il numero di pannelli. La modalità Automatica tiene il ritaglio più grande; con la priorità «meno tagli» contano prima i tagli.
 
 Usa Ripristina predefiniti in basso a sinistra in Impostazioni per riportare tutte le preferenze ai valori di fabbrica.
 

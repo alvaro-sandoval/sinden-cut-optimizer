@@ -245,7 +245,7 @@ _Referencia detallada de las pestañas General, Optimización y Rendimiento._
 | General | Apariencia (Tema) | Claro, Oscuro o Seguir el tema de Windows. |
 | Optimización | Apilar láminas iguales | Automático (agrupa planos idénticos con ×N), Sí o No (muestra cada lámina por separado). |
 | Optimización | Prioridad de optimización | Menos desperdicio (busca menos láminas y retazos grandes aprovechables) o Menos cortes (busca árboles de corte más simples con menos pasadas de sierra). |
-| Optimización | Acomodo de piezas | Automático (mejor aprovechamiento general), Arrinconar contra el lado largo (deja una franja larga sobrante en el lado largo opuesto) o Arrinconar contra el lado corto (deja un gran bloque rectangular en el lado corto opuesto). |
+| Optimización | Acomodo de piezas | Automático (deja el retazo más grande posible, en el lado que sea), Arrinconar contra el lado largo (deja una franja larga sobrante en el lado largo opuesto) o Arrinconar contra el lado corto (deja un gran bloque rectangular en el lado corto opuesto). |
 | Optimización | Dimensión mínima de retazo | Lado más corto que debe tener un sobrante para contarse como retazo aprovechable y no como desperdicio angosto. |
 | Optimización | Refilado por lado (Arriba / Abajo / Izq. / Der.) | Margen que se recorta de los bordes del tablero en bruto antes de cortar piezas (útil si el tablero viene golpeado en las orillas). Se descuenta de la zona útil. |
 | Rendimiento | Núcleos de procesador | Cantidad de hilos paralelos para calcular (por defecto la mitad de los núcleos disponibles). Usar varios núcleos prueba distintos órdenes de piezas a la vez en trabajos grandes. |
@@ -253,7 +253,7 @@ _Referencia detallada de las pestañas General, Optimización y Rendimiento._
 > **Modos de Acomodo de piezas (lados físicos de la lámina)** — Lado largo y Lado corto siempre se refieren a los bordes físicos del tablero, aunque gires la vista en pantalla.
 
 > [!TIP]
-> **El Acomodo de piezas nunca gasta láminas de más:** Cuando eliges Arrinconar contra el lado largo o contra el lado corto, el programa calcula primero el mínimo de láminas en modo Automático y luego reacomoda solo la lámina con más sobrante (y sus copias iguales ×N), asegurando que nunca usarás más tableros que en Automático.
+> **El Acomodo de piezas nunca gasta láminas de más:** En los tres modos (Automático, lado largo y lado corto) el programa calcula primero la cantidad de láminas y luego reacomoda solo la lámina con más sobrante (y sus copias iguales ×N), así que cambiar de modo no cambia la cantidad de tableros. En Automático se queda con el retazo más grande; con la prioridad Menos cortes, primero mandan los cortes.
 
 Usa el botón Restablecer valores por defecto (abajo a la izquierda de Configuración) para volver todos los ajustes a su estado inicial.
 

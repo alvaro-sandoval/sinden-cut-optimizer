@@ -245,7 +245,7 @@ _Alle Optionen in den Tabs Allgemein, Optimierung und Leistung im Detail._
 | Allgemein | Erscheinungsbild (Design) | Hell, Dunkel oder Windows-Design folgen. |
 | Optimierung | Gleiche Platten stapeln | Auto (fasst identische Schnittpläne unter ×N zusammen), Ja oder Nein (zeigt jede Platte einzeln). |
 | Optimierung | Optimierungspriorität | Wenig Verschnitt (bevorzugt weniger Platten und größere zusammenhängende Reststücke) oder Weniger Schnitte (bevorzugt einfachere Schnittbäume mit weniger Sägedurchgängen). |
-| Optimierung | Teileanordnung | Automatisch (beste Gesamtausnutzung), An Längskante bündeln (lässt einen langen Reststreifen an der gegenüberliegenden Längskante) oder An Kurzkante bündeln (lässt einen großen rechteckigen Restblock an der gegenüberliegenden Kurzkante). |
+| Optimierung | Teileanordnung | Automatisch (lässt das größtmögliche Reststück, egal an welcher Seite), An Längskante bündeln (lässt einen langen Reststreifen an der gegenüberliegenden Längskante) oder An Kurzkante bündeln (lässt einen großen rechteckigen Restblock an der gegenüberliegenden Kurzkante). |
 | Optimierung | Mindestmaß für Reststücke | Kürzeste Seitenlänge, die ein Reststück haben muss, um als nutzbares Reststück statt als schmaler Verschnitt zu zählen. |
 | Optimierung | Randbeschnitt (Oben / Unten / Links / Rechts) | Rand, der vor dem Zuschnitt rund um die Rohplatte weggeschnitten wird (praktisch bei beschädigten Werkskanten). Wird automatisch von der Nutzfläche abgezogen. |
 | Leistung | CPU-Kerne | Anzahl paralleler Threads für die Berechnung (Standard: Hälfte der verfügbaren Kerne). Mehr Kerne prüfen bei größeren Aufträgen mehrere Teilereihenfolgen gleichzeitig. |
@@ -253,7 +253,7 @@ _Alle Optionen in den Tabs Allgemein, Optimierung und Leistung im Detail._
 > **Modi der Teileanordnung (physische Plattenkanten)** — Längskante und Kurzkante beziehen sich immer auf die physischen Plattenkanten – unabhängig davon, wie Sie die Ansicht drehen.
 
 > [!TIP]
-> **Die Teileanordnung verbraucht nie zusätzliche Platten:** Wenn Sie An Längskante bündeln oder An Kurzkante bündeln wählen, ermittelt SINDEN zuerst die minimale Plattenanzahl im Automatikmodus und ordnet anschließend nur die Platte mit dem größten Reststück (samt identischer ×N-Kopien) neu an – garantiert ohne Mehrverbrauch an Platten.
+> **Die Teileanordnung verbraucht nie zusätzliche Platten:** In allen drei Modi (Automatisch, Längskante und Kurzkante) ermittelt SINDEN zuerst die Plattenanzahl und ordnet dann nur die Platte mit dem größten Rest (samt identischer ×N-Kopien) neu an; ein Moduswechsel ändert die Plattenanzahl nicht. Automatisch behält das größte Reststück; bei der Priorität „weniger Schnitte“ zählen zuerst die Schnitte.
 
 Mit Standardwerte wiederherstellen unten links im Einstellungsfenster setzen Sie alle Optionen wieder auf die Werkseinstellungen zurück.
 

@@ -245,7 +245,7 @@ _Referência detalhada das abas Geral, Otimização e Desempenho._
 | Geral | Aparência (Tema) | Claro, Escuro ou Seguir o tema do Windows. |
 | Otimização | Agrupar chapas iguais | Automático (agrupa planos idênticos com ×N), Sim ou Não (exibe cada chapa separadamente). |
 | Otimização | Prioridade de otimização | Menor desperdício (prioriza menos chapas e sobras maiores aproveitáveis) ou Menos cortes (prioriza árvores de corte mais simples com menos passadas na serra). |
-| Otimização | Disposição das peças | Automático (melhor aproveitamento geral), Encostar no lado comprido (deixa uma faixa longa de sobra no lado comprido oposto) ou Encostar no lado curto (deixa um bloco retangular grande no lado curto oposto). |
+| Otimização | Disposição das peças | Automático (deixa o maior retalho possível, no lado que for), Encostar no lado comprido (deixa uma faixa longa de sobra no lado comprido oposto) ou Encostar no lado curto (deixa um bloco retangular grande no lado curto oposto). |
 | Otimização | Medida mínima de sobra | Menor lado que uma sobra deve ter para contar como sobra aproveitável e não como retalho estreito (desperdício). |
 | Otimização | Refile de bordas (Superior / Inferior / Esquerdo / Direito) | Margem refilada de cada borda das chapas brutas antes de cortar as peças (útil para bordas de fábrica lascadas ou irregulares). Descontado automaticamente da área útil. |
 | Desempenho | Núcleos da CPU | Número de threads paralelas usadas durante a otimização (padrão: metade dos núcleos disponíveis). Mais núcleos testam várias ordens de peças ao mesmo tempo em projetos maiores. |
@@ -253,7 +253,7 @@ _Referência detalhada das abas Geral, Otimização e Desempenho._
 > **Modos de Disposição das peças (lados físicos da chapa)** — Lado comprido e Lado curto sempre se referem às bordas físicas da chapa, mesmo que você gire a visualização do diagrama.
 
 > [!TIP]
-> **A Disposição das peças nunca gasta chapas extras:** Quando você escolhe Encostar no lado comprido ou Encostar no lado curto, o SINDEN primeiro calcula o número ótimo de chapas no modo Automático e depois reorganiza apenas a chapa com mais sobra (e suas cópias idênticas ×N), garantindo que você nunca usará mais chapas do que no modo Automático.
+> **A Disposição das peças nunca gasta chapas extras:** Nos três modos (Automático, lado comprido e lado curto) o programa calcula primeiro a quantidade de chapas e depois reorganiza apenas a chapa com mais sobra (e suas cópias idênticas ×N); mudar de modo não muda a quantidade de chapas. O Automático fica com o maior retalho; com a prioridade de menos cortes, os cortes vêm primeiro.
 
 Use Restaurar padrões no canto inferior esquerdo de Configurações para voltar todos os ajustes aos valores de fábrica.
 
