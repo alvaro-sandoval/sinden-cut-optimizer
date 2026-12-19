@@ -253,7 +253,7 @@ _Référence détaillée des onglets Général, Optimisation et Performances._
 > **Modes de placement des pièces (côtés physiques du panneau)** — Grand côté et Petit côté désignent toujours les bords physiques du panneau, même si vous pivotez l'affichage à l'écran.
 
 > [!TIP]
-> **Le placement des pièces ne consomme jamais de panneau supplémentaire:** Dans les trois modes (Automatique, grand côté et petit côté), le programme calcule d'abord le nombre de panneaux puis réorganise uniquement le panneau comportant le plus de chute (et ses copies identiques ×N) : changer de mode ne change pas le nombre de panneaux. Le mode Automatique garde la plus grande chute ; avec la priorité « moins de coupes », les coupes passent d'abord.
+> **Le placement des pièces ne consomme jamais de panneau supplémentaire:** Dans les trois modes (Automatique, grand côté et petit côté), le programme calcule d'abord le nombre de panneaux puis réorganise uniquement le panneau comportant le plus de chute de chaque matériau (et ses copies identiques ×N) : changer de mode ne change pas le nombre de panneaux. Le mode Automatique garde la plus grande chute ; avec la priorité « moins de coupes », les coupes passent d'abord.
 
 Utilisez Rétablir les valeurs par défaut en bas à gauche de Paramètres pour revenir aux réglages d'origine.
 

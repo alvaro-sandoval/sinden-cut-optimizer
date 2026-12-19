@@ -253,7 +253,7 @@ _Alle Optionen in den Tabs Allgemein, Optimierung und Leistung im Detail._
 > **Modi der Teileanordnung (physische Plattenkanten)** — Längskante und Kurzkante beziehen sich immer auf die physischen Plattenkanten – unabhängig davon, wie Sie die Ansicht drehen.
 
 > [!TIP]
-> **Die Teileanordnung verbraucht nie zusätzliche Platten:** In allen drei Modi (Automatisch, Längskante und Kurzkante) ermittelt SINDEN zuerst die Plattenanzahl und ordnet dann nur die Platte mit dem größten Rest (samt identischer ×N-Kopien) neu an; ein Moduswechsel ändert die Plattenanzahl nicht. Automatisch behält das größte Reststück; bei der Priorität „weniger Schnitte“ zählen zuerst die Schnitte.
+> **Die Teileanordnung verbraucht nie zusätzliche Platten:** In allen drei Modi (Automatisch, Längskante und Kurzkante) ermittelt SINDEN zuerst die Plattenanzahl und ordnet dann nur die Platte mit dem größten Rest jedes Materials (samt identischer ×N-Kopien) neu an; ein Moduswechsel ändert die Plattenanzahl nicht. Automatisch behält das größte Reststück; bei der Priorität „weniger Schnitte“ zählen zuerst die Schnitte.
 
 Mit Standardwerte wiederherstellen unten links im Einstellungsfenster setzen Sie alle Optionen wieder auf die Werkseinstellungen zurück.
 

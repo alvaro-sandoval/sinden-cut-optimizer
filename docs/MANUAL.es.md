@@ -253,7 +253,7 @@ _Referencia detallada de las pestañas General, Optimización y Rendimiento._
 > **Modos de Acomodo de piezas (lados físicos de la lámina)** — Lado largo y Lado corto siempre se refieren a los bordes físicos del tablero, aunque gires la vista en pantalla.
 
 > [!TIP]
-> **El Acomodo de piezas nunca gasta láminas de más:** En los tres modos (Automático, lado largo y lado corto) el programa calcula primero la cantidad de láminas y luego reacomoda solo la lámina con más sobrante (y sus copias iguales ×N), así que cambiar de modo no cambia la cantidad de tableros. En Automático se queda con el retazo más grande; con la prioridad Menos cortes, primero mandan los cortes.
+> **El Acomodo de piezas nunca gasta láminas de más:** En los tres modos (Automático, lado largo y lado corto) el programa calcula primero la cantidad de láminas y luego reacomoda solo la lámina con más sobrante de cada material (y sus copias iguales ×N), así que cambiar de modo no cambia la cantidad de tableros. En Automático se queda con el retazo más grande; con la prioridad Menos cortes, primero mandan los cortes.
 
 Usa el botón Restablecer valores por defecto (abajo a la izquierda de Configuración) para volver todos los ajustes a su estado inicial.
 

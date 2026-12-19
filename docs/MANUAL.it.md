@@ -253,7 +253,7 @@ _Guida dettagliata alle schede Generali, Ottimizzazione e Prestazioni._
 > **Modalità Disposizione pezzi (lati fisici del pannello)** — Lato lungo e Lato corto si riferiscono sempre ai bordi fisici del pannello, indipendentemente dalla rotazione della vista.
 
 > [!TIP]
-> **La Disposizione pezzi non spreca mai pannelli extra:** In tutte e tre le modalità (Automatica, lato lungo e lato corto) il programma calcola prima il numero di pannelli e poi riorganizza solo il pannello con più avanzo (e le eventuali copie ×N): cambiare modalità non cambia il numero di pannelli. La modalità Automatica tiene il ritaglio più grande; con la priorità «meno tagli» contano prima i tagli.
+> **La Disposizione pezzi non spreca mai pannelli extra:** In tutte e tre le modalità (Automatica, lato lungo e lato corto) il programma calcola prima il numero di pannelli e poi riorganizza solo il pannello con più avanzo di ogni materiale (e le eventuali copie ×N): cambiare modalità non cambia il numero di pannelli. La modalità Automatica tiene il ritaglio più grande; con la priorità «meno tagli» contano prima i tagli.
 
 Usa Ripristina predefiniti in basso a sinistra in Impostazioni per riportare tutte le preferenze ai valori di fabbrica.
 

@@ -253,7 +253,7 @@ _Referência detalhada das abas Geral, Otimização e Desempenho._
 > **Modos de Disposição das peças (lados físicos da chapa)** — Lado comprido e Lado curto sempre se referem às bordas físicas da chapa, mesmo que você gire a visualização do diagrama.
 
 > [!TIP]
-> **A Disposição das peças nunca gasta chapas extras:** Nos três modos (Automático, lado comprido e lado curto) o programa calcula primeiro a quantidade de chapas e depois reorganiza apenas a chapa com mais sobra (e suas cópias idênticas ×N); mudar de modo não muda a quantidade de chapas. O Automático fica com o maior retalho; com a prioridade de menos cortes, os cortes vêm primeiro.
+> **A Disposição das peças nunca gasta chapas extras:** Nos três modos (Automático, lado comprido e lado curto) o programa calcula primeiro a quantidade de chapas e depois reorganiza apenas a chapa com mais sobra de cada material (e suas cópias idênticas ×N); mudar de modo não muda a quantidade de chapas. O Automático fica com o maior retalho; com a prioridade de menos cortes, os cortes vêm primeiro.
 
 Use Restaurar padrões no canto inferior esquerdo de Configurações para voltar todos os ajustes aos valores de fábrica.
 

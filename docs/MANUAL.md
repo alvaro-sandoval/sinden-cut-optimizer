@@ -253,7 +253,7 @@ _Detailed reference for General, Optimization, and Performance tabs._
 > **Piece packing modes (physical sheet sides)** — Long side and Short side always refer to the physical edges of the sheet, regardless of whether you rotate the diagram view.
 
 > [!TIP]
-> **Piece packing never wastes extra sheets:** In all three modes (Automatic, long side and short side) the program first works out the sheet count and then re-packs only the sheet with the most leftover (plus any identical ×N copies), so switching modes does not change the number of sheets. Automatic keeps the largest single offcut; with the Fewer cuts priority, cuts come first.
+> **Piece packing never wastes extra sheets:** In all three modes (Automatic, long side and short side) the program first works out the sheet count and then re-packs only the sheet with the most leftover of each material (plus any identical ×N copies), so switching modes does not change the number of sheets. Automatic keeps the largest single offcut; with the Fewer cuts priority, cuts come first.
 
 Use Reset defaults at the bottom left of Settings to restore all settings to factory values.
 
