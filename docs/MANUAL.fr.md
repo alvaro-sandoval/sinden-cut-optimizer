@@ -92,7 +92,7 @@ Les tableaux Pièces et Panneaux fonctionnent comme une feuille de saisie rapide
 | Case de ligne | Pièces et Panneaux | Inclut (cochée) ou exclut temporairement (décochée) la ligne du calcul sans la supprimer. Les lignes désactivées n'affichent aucune couleur de résultat. |
 | Long. / Larg. | Pièces et Panneaux | Cotes dans l'unité active (mm, cm ou in). L'ordre peut être inversé en Largeur × Longueur dans Paramètres. Accepte le point ou la virgule décimale, ainsi que les fractions en pouces. |
 | Qté (Quantité) | Pièces et Panneaux | Nombre entier (minimum 1). Survolez ou sélectionnez le champ pour afficher les flèches haut/bas, ou utilisez les touches ↑ / ↓. La molette de la souris est bloquée pour éviter toute modification accidentelle. |
-| Prio. (Priorité) | Pièces uniquement (si activé) | Entier de 1 à 99 où 1 correspond à la priorité LA PLUS ÉLEVÉE (pièce placée en premier sur les premiers panneaux). Utilise les mêmes flèches haut/bas. |
+| Prio. (Priorité) | Pièces uniquement (si activé) | Entier de 1 à 99. Les pièces à 1 sont nécessaires ; de 2 à 99, elles sont facultatives et placées seulement si elles tiennent. Utilise les mêmes flèches haut/bas. |
 | Étiquette | Pièces uniquement (si activé) | Nom personnalisé (ex. Côté gauche, Porte A) affiché sur le plan, la séquence de coupes, les exports et les étiquettes QR. |
 | Matériau | Pièces et Panneaux (si activé) | Nom du matériau avec saisie semi-automatique basée sur les valeurs du projet. Les pièces sont placées UNIQUEMENT sur des panneaux portant exactement le même matériau. |
 | Chants | Pièces uniquement (si activé) | Sélecteur de placage de chants sur 4 bords (Haut, Droit, Bas, Gauche). Dessiné par des traits épais sur le plan, les PDF et les étiquettes QR. |
@@ -131,10 +131,10 @@ Le panneau Options, en bas de la colonne gauche, regroupe les règles de débit 
 | Matériaux | Désactivé | Affiche la colonne Matériau dans Pièces et Panneaux. Chaque matériau est optimisé séparément et indiqué à côté du titre de chaque panneau. |
 | Chants | Désactivé | Affiche le sélecteur de chants sur 4 bords dans Pièces afin de repérer les chants plaqués sur le plan, les PDF et les étiquettes. |
 | Sens du fil | Désactivé | Affiche la colonne Fil dans Pièces (Libre / Selon la longueur / Selon la largeur). Les pièces à fil fixe ne pivotent pas à contre-fil du panneau. |
-| Priorité des pièces | Désactivé | Affiche la colonne Prio. (1 = plus haute, 99 = plus basse). Désactivé, toutes les pièces ont la même priorité et le moteur principal le plus rapide (PackingSolver) est utilisé. Activé avec des priorités différentes, le moteur place d'abord la priorité 1 puis comble les espaces restants. |
+| Priorité des pièces | Désactivé | Affiche la colonne Prio. (1 = nécessaires, 2 à 99 = facultatives). Désactivé, toutes les pièces sont nécessaires. Activé avec des priorités différentes, seuls les panneaux requis par les pièces de priorité 1 sont utilisés et les autres pièces comblent les vides. |
 
 > [!WARNING]
-> **Convention de priorité (1 = en premier):** Plus le chiffre est petit, PLUS la priorité est haute : les pièces de priorité 1 sont placées en premier sur les premiers panneaux, puis 2, 3, etc. Laissez Priorité des pièces désactivée si vous n'avez pas besoin d'imposer un ordre particulier, car à priorité égale le moteur principal obtient le meilleur rendement matière.
+> **Priorité 1 = nécessaire ; les autres, facultatives:** Les pièces de priorité 1 sont toutes placées, sur la plus petite surface de panneau possible. Celles de priorité 2, 3, etc. ne font que combler les vides restants, dans cet ordre : elles n'ouvrent jamais un nouveau panneau, et celles qui ne tiennent pas sont signalées « Facultative : n'a pas tenu sur les panneaux utilisés ». Si toutes tiennent sur ces panneaux, elles sont toutes placées. Si aucune pièce n'a la priorité 1, ce sont celles du plus petit numéro qui sont nécessaires. Un matériau qui n'a que des pièces facultatives n'utilise aucun panneau. Si vous devez couper toutes les pièces, laissez Priorité des pièces désactivée.
 
 ---
 

@@ -92,7 +92,7 @@ Both Parts and Sheets work as fast spreadsheet-style tables. Press Enter to jump
 | Row checkbox | Parts & Sheets | Includes (checked) or temporarily excludes (unchecked) that row from calculations without deleting it. Unchecked rows never show result colors. |
 | Length / Width | Parts & Sheets | Dimensions in the active unit (mm, cm, or in). Order can be changed to Width × Length in Settings. Accepts dot or comma decimals, plus fractions in inches. |
 | Qty (Quantity) | Parts & Sheets | Integer count (minimum 1). Hover or focus to reveal up/down stepper arrows, or use keyboard Up/Down arrows. Mouse wheel is blocked so scrolling never alters numbers by accident. |
-| Prio. (Priority) | Parts only (when enabled) | Integer from 1 to 99 where 1 is the HIGHEST priority (placed first on early sheets). Uses the same up/down stepper arrows. |
+| Prio. (Priority) | Parts only (when enabled) | Integer from 1 to 99. Parts with 1 are required; 2 to 99 are optional and only placed if they fit. Uses the same up/down stepper arrows. |
 | Label | Parts only (when enabled) | Custom name (e.g. Side Left, Door A) shown inside the diagram, cut sequence, exports, and QR labels. |
 | Material | Parts & Sheets (when enabled) | Material name with autocomplete from values already used in the project. Parts are placed ONLY on sheets with the exact same material. |
 | Edges | Parts only (when enabled) | 4-side edge banding selector (Top, Right, Bottom, Left). Drawn as thick marks on the diagram, PDFs, and QR labels. |
@@ -131,10 +131,10 @@ The Options panel at the bottom of the left column controls cutting rules that a
 | Materials | Off | Shows the Material column in both Parts and Sheets. Each material is optimized separately and printed next to each sheet title. |
 | Edge banding | Off | Shows the 4-side edge selector in Parts so banded edges are marked on the diagram, PDFs, and labels. |
 | Grain direction | Off | Shows the Grain selector in Parts (Any / Along length / Along width). Parts with fixed grain cannot be rotated against the sheet. |
-| Part priority | Off | Shows the Prio. column (1 = highest, 99 = lowest). When off, all parts share equal priority and the fastest main engine (PackingSolver) is used. When on with differing priorities, the engine places priority 1 first and fills remaining gaps. |
+| Part priority | Off | Shows the Prio. column (1 = required, 2 to 99 = optional). When off, all parts are required. When on with differing priorities, only the sheets needed by priority 1 parts are used and the gaps are filled with the rest. |
 
 > [!WARNING]
-> **Priority convention (1 = first):** Lower numbers have HIGHER priority: Priority 1 parts are placed first on the earliest sheets, then 2, 3, and so on. Leave Part priority turned OFF unless you specifically need certain parts placed before others, because equal priority lets the main engine achieve the tightest sheet usage.
+> **Priority 1 = required; the rest are optional:** All priority 1 parts are placed, using as little sheet area as possible. Parts with priority 2, 3 and so on only fill the remaining gaps, in that order: they never open a new sheet, and the ones that do not fit are listed as “Optional: did not fit on the sheets used”. If every part fits on those sheets, they are all placed. If no part has priority 1, the lowest number in the job is required. A material with only optional parts uses no sheets. If you need to cut every part, leave Part priority turned OFF.
 
 ---
 

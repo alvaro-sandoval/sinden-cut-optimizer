@@ -92,7 +92,7 @@ Sowohl Teile als auch Platten funktionieren wie schnelle Eingabetabellen. Mit de
 | Zeilen-Häkchen | Teile & Platten | Bezieht die Zeile ein (angehakt) oder schließt sie vorübergehend aus (abgewählt), ohne sie zu löschen. Deaktivierte Zeilen erhalten keine Ergebnisfarben. |
 | Länge / Breite | Teile & Platten | Maße in der aktiven Einheit (mm, cm oder in). Reihenfolge kann in den Einstellungen auf Breite × Länge umgestellt werden. Akzeptiert Punkt oder Komma sowie Brüche bei Zoll. |
 | Anz. (Anzahl) | Teile & Platten | Ganze Zahl (mindestens 1). Beim Überfahren oder Fokus erscheinen Auf-/Ab-Pfeile; auch die Pfeiltasten ↑/↓ funktionieren. Das Mausrad ist gesperrt, damit beim Scrollen keine Werte versehentlich geändert werden. |
-| Prio. (Priorität) | Nur Teile (wenn aktiv) | Ganze Zahl von 1 bis 99, wobei 1 die HÖCHSTE Priorität ist (wird zuerst auf den ersten Platten platziert). Nutzt ebenfalls Auf-/Ab-Pfeile. |
+| Prio. (Priorität) | Nur Teile (wenn aktiv) | Ganze Zahl von 1 bis 99. Teile mit 1 sind notwendig; 2 bis 99 sind optional und werden nur platziert, wenn sie passen. Nutzt ebenfalls Auf-/Ab-Pfeile. |
 | Bezeichnung | Nur Teile (wenn aktiv) | Freier Name (z. B. Seite links, Tür A), sichtbar im Schnittplan, in der Schnittfolge, in Exporten und auf QR-Etiketten. |
 | Material | Teile & Platten (wenn aktiv) | Materialname mit Autovervollständigung bereits verwendeter Werte. Teile werden NUR auf Platten mit exakt demselben Material platziert. |
 | Kanten | Nur Teile (wenn aktiv) | 4-Seiten-Auswahl für Kantenband (Oben, Rechts, Unten, Links). Wird als kräftige Markierung im Schnittplan, im PDF und auf QR-Etiketten gezeichnet. |
@@ -131,10 +131,10 @@ Der Bereich Optionen unten in der linken Spalte steuert Schnittregeln, die direk
 | Materialien | Aus | Blendet die Spalte Material in Teile und Platten ein. Jedes Material wird getrennt optimiert und neben jedem Plattentitel angezeigt. |
 | Kanten | Aus | Blendet die 4-Seiten-Kantenauswahl unter Teile ein, sodass bekantete Seiten im Schnittplan, PDF und auf Etiketten markiert werden. |
 | Maserungsrichtung | Aus | Blendet die Spalte Maserung unter Teile ein (Frei / Längs / Quer). Teile mit fester Maserung werden nicht gegen die Plattenmaserung gedreht. |
-| Teilepriorität | Aus | Blendet die Spalte Prio. ein (1 = höchste, 99 = niedrigste). Ist sie aus, haben alle Teile gleiche Priorität und die schnellste Haupt-Engine (PackingSolver) läuft. Bei unterschiedlichen Prioritäten werden Teile mit Priorität 1 zuerst platziert und verbleibende Lücken aufgefüllt. |
+| Teilepriorität | Aus | Blendet die Spalte Prio. ein (1 = notwendig, 2 bis 99 = optional). Ist sie aus, sind alle Teile notwendig. Bei unterschiedlichen Prioritäten werden nur die Platten verwendet, die die Teile mit Priorität 1 brauchen, und die Lücken mit den übrigen gefüllt. |
 
 > [!WARNING]
-> **Prioritätsregel (1 = zuerst):** Kleinere Zahlen bedeuten HÖHERE Priorität: Teile mit Priorität 1 kommen zuerst auf die ersten Platten, danach 2, 3 usw. Lassen Sie Teilepriorität ausgeschaltet, wenn keine feste Reihenfolge nötig ist – bei gleicher Priorität erzielt die Haupt-Engine die beste Plattenausnutzung.
+> **Priorität 1 = notwendig, alle anderen optional:** Alle Teile mit Priorität 1 werden auf möglichst wenig Plattenfläche platziert. Teile mit Priorität 2, 3 usw. füllen nur die verbleibenden Lücken, in dieser Reihenfolge: Sie öffnen nie eine neue Platte, und was nicht passt, erscheint als „Optional: passte nicht auf die verwendeten Platten“. Passen alle Teile auf diese Platten, werden alle platziert. Hat kein Teil Priorität 1, sind die mit der niedrigsten Zahl notwendig. Ein Material mit ausschließlich optionalen Teilen verbraucht keine Platten. Wenn alle Teile geschnitten werden müssen, lassen Sie Teilepriorität ausgeschaltet.
 
 ---
 

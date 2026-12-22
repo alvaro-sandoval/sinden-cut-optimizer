@@ -92,7 +92,7 @@ Tanto Piezas como Láminas funcionan como tablas rápidas de captura. Al pulsar 
 | Casilla de cada fila | Piezas y Láminas | Incluye (marcada) o excluye temporalmente (desmarcada) esa fila del cálculo sin borrarla. Las filas desactivadas no llevan color de resultado. |
 | Largo / Ancho | Piezas y Láminas | Medidas en la unidad activa (mm, cm o in). Puedes invertir el orden a Ancho × Largo en Configuración. Admite punto o coma decimal, y fracciones en pulgadas. |
 | Cant. (Cantidad) | Piezas y Láminas | Número entero (mínimo 1). Al pasar el mouse o enfocar aparecen flechas arriba/abajo; también funcionan las teclas ↑ y ↓. La rueda del mouse está bloqueada para evitar cambios por accidente. |
-| Prior. (Prioridad) | Solo Piezas (si está activa) | Entero del 1 al 99 donde 1 es la prioridad MÁS ALTA (se ubica primero en las primeras láminas). Usa flechas arriba/abajo. |
+| Prior. (Prioridad) | Solo Piezas (si está activa) | Entero del 1 al 99. Las piezas con 1 son necesarias; de 2 a 99 son opcionales y solo entran si caben. Usa flechas arriba/abajo. |
 | Etiqueta | Solo Piezas (si está activa) | Nombre libre (ej. Costado izq., Puerta A) visible en el diagrama, la secuencia de cortes, las exportaciones y las etiquetas QR. |
 | Material | Piezas y Láminas (si está activa) | Nombre del material con autocompletado de los ya escritos. Cada pieza solo se coloca en láminas con exactamente el mismo material. |
 | Cantos | Solo Piezas (si está activa) | Selector de los 4 bordes (Arriba, Derecha, Abajo, Izquierda). Se dibujan como marcas gruesas en el diagrama, los PDF y las etiquetas QR. |
@@ -131,10 +131,10 @@ El panel Opciones, al pie de la columna izquierda, agrupa las reglas de corte qu
 | Materiales | Apagado | Muestra la columna Material en Piezas y Láminas. Cada material se optimiza por separado y aparece en el título de cada lámina. |
 | Cantos | Apagado | Muestra el selector de 4 bordes en Piezas para marcar los lados con tapacanto en el diagrama, los PDF y las etiquetas. |
 | Dirección de veta | Apagado | Muestra la columna Veta en Piezas (Libre / A lo largo / A lo ancho). Las piezas con veta fija no se giran contra el sentido de la lámina. |
-| Prioridad por pieza | Apagado | Muestra la columna Prior. (1 = más alta, 99 = más baja). Apagado, todas las piezas tienen igual prioridad y trabaja el motor principal más rápido (PackingSolver). Encendido con prioridades distintas, coloca primero las de prioridad 1 y rellena los huecos restantes. |
+| Prioridad por pieza | Apagado | Muestra la columna Prior. (1 = necesarias, 2 a 99 = opcionales). Apagado, todas las piezas son necesarias. Encendido con prioridades distintas, usa solo las láminas que piden las piezas de prioridad 1 y rellena los huecos con las demás. |
 
 > [!WARNING]
-> **Convención de prioridad (1 = primero):** El número más bajo tiene MAYOR prioridad: las piezas con prioridad 1 se ubican primero en las primeras láminas, luego las 2, 3, etc. Deja Prioridad por pieza apagada si no necesitas forzar un orden concreto, ya que así el motor principal logra el mejor aprovechamiento de tablero.
+> **Prioridad 1 = necesaria; las demás, opcionales:** Las piezas con prioridad 1 entran todas, en la menor cantidad de lámina posible. Las de prioridad 2, 3, etc. solo ocupan los huecos que quedan, en ese orden: nunca abren una lámina nueva, y las que no caben aparecen como «Opcional: no cupo en las láminas usadas». Si todas caben en esas láminas, entran todas. Si nadie tiene prioridad 1, son necesarias las del número más bajo. Un material que solo tenga piezas opcionales no gasta láminas. Si necesitas cortar todas las piezas, deja Prioridad por pieza apagada.
 
 ---
 

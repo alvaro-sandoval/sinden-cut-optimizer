@@ -92,7 +92,7 @@ Sia Pezzi sia Pannelli funzionano come tabelle rapide in stile foglio di calcolo
 | Casella di riga | Pezzi e Pannelli | Include (spuntata) o esclude temporaneamente (deselezionata) la riga dal calcolo senza eliminarla. Le righe disattivate non mostrano colori di risultato. |
 | Lungh. / Largh. | Pezzi e Pannelli | Dimensioni nell'unità attiva (mm, cm o in). L'ordine può essere invertito in Larghezza × Lunghezza in Impostazioni. Accetta punto o virgola decimale, più le frazioni in pollici. |
 | Qtà (Quantità) | Pezzi e Pannelli | Numero intero (minimo 1). Passando il mouse o entrando nel campo compaiono le frecce su/giù; funzionano anche i tasti freccia Su/Giù. La rotella del mouse è bloccata per evitare modifiche accidentali. |
-| Prio. (Priorità) | Solo Pezzi (se attiva) | Numero intero da 1 a 99 dove 1 è la priorità PIÙ ALTA (posizionato per primo sui primi pannelli). Usa le stesse frecce su/giù. |
+| Prio. (Priorità) | Solo Pezzi (se attiva) | Numero intero da 1 a 99. I pezzi con 1 sono necessari; da 2 a 99 sono facoltativi ed entrano solo se ci stanno. Usa le stesse frecce su/giù. |
 | Etichetta | Solo Pezzi (se attiva) | Nome personalizzato (es. Fianco sin., Anta A) visibile nello schema, nella sequenza di taglio, nelle esportazioni e nelle etichette QR. |
 | Materiale | Pezzi e Pannelli (se attiva) | Nome del materiale con completamento automatico dai valori già usati nel progetto. I pezzi vengono posizionati SOLO su pannelli con lo stesso identico materiale. |
 | Bordi | Solo Pezzi (se attiva) | Selettore bordatura sui 4 lati (Sup, Des, Inf, Sin). Disegnati con tratti spessi sullo schema, nei PDF e nelle etichette QR. |
@@ -131,10 +131,10 @@ Il pannello Opzioni, in fondo alla colonna sinistra, raccoglie le regole di tagl
 | Materiali | Disattivo | Mostra la colonna Materiale sia in Pezzi sia in Pannelli. Ogni materiale viene ottimizzato separatamente e indicato accanto al titolo di ogni pannello. |
 | Bordatura | Disattivo | Mostra il selettore bordi sui 4 lati in Pezzi così i lati bordati vengono segnati su schema, PDF ed etichette. |
 | Direzione venatura | Disattivo | Mostra il selettore Venatura in Pezzi (Libera / Lungo la lunghezza / Lungo la larghezza). I pezzi con venatura fissa non possono ruotare rispetto al pannello. |
-| Priorità per pezzo | Disattivo | Mostra la colonna Prio. (1 = massima, 99 = minima). Se disattiva, tutti i pezzi hanno pari priorità e lavora il motore principale più rapido (PackingSolver). Se attiva con priorità diverse, posiziona prima i pezzi con priorità 1 e riempie gli spazi restanti. |
+| Priorità per pezzo | Disattivo | Mostra la colonna Prio. (1 = necessari, da 2 a 99 = facoltativi). Se disattiva, tutti i pezzi sono necessari. Se attiva con priorità diverse, usa solo i pannelli richiesti dai pezzi con priorità 1 e riempie gli spazi con gli altri. |
 
 > [!WARNING]
-> **Convenzione priorità (1 = per primo):** I numeri più bassi hanno priorità PIÙ ALTA: i pezzi con priorità 1 vengono posizionati per primi sui primi pannelli, poi 2, 3 e così via. Lascia Priorità per pezzo disattiva se non ti serve forzare un ordine specifico, perché a pari priorità il motore principale ottiene la resa migliore.
+> **Priorità 1 = necessario; gli altri, facoltativi:** I pezzi con priorità 1 entrano tutti, usando la minore area di pannello possibile. Quelli con priorità 2, 3 e così via occupano solo gli spazi rimasti, in quest'ordine: non aprono mai un nuovo pannello, e quelli che non ci stanno compaiono come «Facoltativo: non è entrato nei pannelli usati». Se tutti ci stanno in quei pannelli, entrano tutti. Se nessun pezzo ha priorità 1, sono necessari quelli con il numero più basso. Un materiale con soli pezzi facoltativi non consuma pannelli. Se devi tagliare tutti i pezzi, lascia Priorità per pezzo disattiva.
 
 ---
 

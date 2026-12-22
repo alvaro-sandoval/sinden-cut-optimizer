@@ -59,7 +59,8 @@ Calculations run on your computer: your parts and projects are never uploaded. I
 ## ✨ Main features
 
 - **Fast local optimization** using several CPU cores, with kerf, trim on the 4 sides, minimum offcut size and part placement.
-- **Parts and sheets** with labels, materials, edge banding, grain direction and priority; validation before calculating.
+- **Parts and sheets** with labels, materials, edge banding and grain direction; several sheet sizes per material; validation before calculating.
+- **Required and optional parts**: priority 1 parts are all placed; the rest only fill gaps without opening new sheets.
 - **Locks**: keep the sheets that came out well and recalculate the rest.
 - **Guided cut sequence**, numbered and synced with the diagram.
 - **Import** from Excel, CSV or copy-paste.

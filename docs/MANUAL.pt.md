@@ -92,7 +92,7 @@ Tanto Peças quanto Chapas funcionam como tabelas rápidas no estilo planilha. P
 | Caixa de cada linha | Peças e Chapas | Inclui (marcada) ou exclui temporariamente (desmarcada) essa linha do cálculo sem apagá-la. Linhas desmarcadas nunca exibem cores de resultado. |
 | Comp. / Larg. | Peças e Chapas | Medidas na unidade ativa (mm, cm ou in). A ordem pode ser invertida para Largura × Comprimento em Configurações. Aceita ponto ou vírgula decimal e frações em polegadas. |
 | Qtd. (Quantidade) | Peças e Chapas | Número inteiro (mínimo 1). Passe o mouse ou foque o campo para ver as setas de aumentar/diminuir, ou use as setas ↑ / ↓ do teclado. A roda do mouse é bloqueada para evitar alterações acidentais ao rolar. |
-| Prio. (Prioridade) | Somente Peças (quando ativa) | Número inteiro de 1 a 99, onde 1 é a prioridade MAIS ALTA (entra primeiro nas primeiras chapas). Usa as mesmas setas ↑ / ↓. |
+| Prio. (Prioridade) | Somente Peças (quando ativa) | Número inteiro de 1 a 99. As peças com 1 são necessárias; de 2 a 99 são opcionais e só entram se couberem. Usa as mesmas setas ↑ / ↓. |
 | Etiqueta | Somente Peças (quando ativa) | Nome personalizado (ex.: Lateral esq., Porta A) exibido no diagrama, na sequência de cortes, nas exportações e nas etiquetas QR. |
 | Material | Peças e Chapas (quando ativa) | Nome do material com preenchimento automático dos materiais já usados no projeto. As peças são colocadas APENAS em chapas com exatamente o mesmo material. |
 | Bordas | Somente Peças (quando ativa) | Seletor de fita de borda nos 4 lados (Superior, Direita, Inferior, Esquerda). Desenhado como traços grossos no diagrama, nos PDFs e nas etiquetas QR. |
@@ -131,10 +131,10 @@ O painel Opções, na parte inferior da coluna esquerda, controla as regras de c
 | Materiais | Desligado | Exibe a coluna Material em Peças e Chapas. Cada material é otimizado separadamente e aparece no título de cada chapa. |
 | Fita de borda | Desligado | Exibe o seletor de 4 bordas em Peças para marcar os lados com fita de borda no diagrama, nos PDFs e nas etiquetas. |
 | Direção do veio | Desligado | Exibe o seletor de Veio em Peças (Livre / No comprimento / Na largura). Peças com veio fixo não são giradas contra o sentido da chapa. |
-| Prioridade por peça | Desligado | Exibe a coluna Prio. (1 = mais alta, 99 = mais baixa). Desligado, todas as peças têm a mesma prioridade e o motor principal mais rápido (PackingSolver) é usado. Ligado com prioridades diferentes, posiciona primeiro a prioridade 1 e preenche os espaços restantes. |
+| Prioridade por peça | Desligado | Exibe a coluna Prio. (1 = necessárias, 2 a 99 = opcionais). Desligado, todas as peças são necessárias. Ligado com prioridades diferentes, usa apenas as chapas exigidas pelas peças de prioridade 1 e preenche os espaços com as demais. |
 
 > [!WARNING]
-> **Convenção de prioridade (1 = primeiro):** Números menores têm prioridade MAIOR: peças de prioridade 1 entram primeiro nas primeiras chapas, depois 2, 3 e assim por diante. Deixe Prioridade por peça DESLIGADA se não precisar forçar uma ordem específica, pois com prioridade igual o motor principal obtém o melhor aproveitamento de chapa.
+> **Prioridade 1 = necessária; as demais, opcionais:** As peças de prioridade 1 entram todas, usando a menor área de chapa possível. As de prioridade 2, 3 etc. só ocupam os espaços que sobram, nessa ordem: nunca abrem uma chapa nova, e as que não cabem aparecem como «Opcional: não coube nas chapas usadas». Se todas couberem nessas chapas, entram todas. Se nenhuma tiver prioridade 1, são necessárias as de número mais baixo. Um material só com peças opcionais não gasta chapas. Se precisar cortar todas as peças, deixe Prioridade por peça DESLIGADA.
 
 ---
 

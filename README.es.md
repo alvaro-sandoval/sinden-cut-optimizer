@@ -59,7 +59,8 @@ El programa calcula en su computador: no sube sus piezas ni sus proyectos a inte
 ## ✨ Funciones principales
 
 - **Optimización local y rápida** con varios núcleos, con ancho de corte, refilado en los 4 lados, retazo mínimo y acomodo de piezas.
-- **Piezas y láminas** con etiquetas, materiales, tapacanto, veta y prioridad; validación antes de calcular.
+- **Piezas y láminas** con etiquetas, materiales, tapacanto y veta; varios tamaños de lámina por material; validación antes de calcular.
+- **Piezas necesarias y opcionales**: las de prioridad 1 entran todas; las demás solo ocupan huecos, sin abrir láminas nuevas.
 - **Candados**: conserve las láminas que ya quedaron bien y vuelva a calcular el resto.
 - **Secuencia de corte guiada**, numerada y sincronizada con el diagrama.
 - **Importa** desde Excel, CSV o copiar y pegar.
